@@ -10,177 +10,9 @@
     "id": "https://openalex.org/S22240167",
     "display_name": "Chinese Medical Journal"
   },
-  "communication research": {
-    "id": "https://openalex.org/S28604305",
-    "display_name": "Communication Research"
-  },
-  "communication research reports": {
-    "id": "https://openalex.org/S91956071",
-    "display_name": "Communication Research Reports"
-  },
-  "comparative education review": {
-    "id": "https://openalex.org/S168329810",
-    "display_name": "Comparative Education Review"
-  },
-  "comparative political studies": {
-    "id": "https://openalex.org/S105556297",
-    "display_name": "Comparative Political Studies"
-  },
-  "complementary therapies in medicine": {
-    "id": "https://openalex.org/S7715451",
-    "display_name": "Complementary Therapies in Medicine"
-  },
-  "computers & education": {
-    "id": "https://openalex.org/S4210172634",
-    "display_name": "Computers & Education"
-  },
-  "computers in human behavior": {
-    "id": "https://openalex.org/S204030396",
-    "display_name": "Computers in Human Behavior"
-  },
-  "consciousness and cognition": {
-    "id": "https://openalex.org/S75102731",
-    "display_name": "Consciousness and Cognition"
-  },
-  "contemporary educational psychology": {
-    "id": "https://openalex.org/S64506217",
-    "display_name": "Contemporary Educational Psychology"
-  },
-  "creativity research journal": {
-    "id": "https://openalex.org/S9211381",
-    "display_name": "Creativity Research Journal"
-  },
-  "crime & delinquency": {
-    "id": "https://openalex.org/S75692751",
-    "display_name": "Crime & Delinquency"
-  },
-  "crime science": {
-    "id": "https://openalex.org/S2495265100",
-    "display_name": "Crime Science"
-  },
-  "criminology": {
-    "id": "https://openalex.org/S67613863",
-    "display_name": "Criminology"
-  },
-  "cultural diversity & ethnic minority psychology": {
-    "id": "https://openalex.org/S13068289",
-    "display_name": "Cultural Diversity & Ethnic Minority Psychology"
-  },
-  "current biology": {
-    "id": "https://openalex.org/S128425624",
-    "display_name": "Current Biology"
-  },
-  "current psychology": {
-    "id": "https://openalex.org/S203585231",
-    "display_name": "Current Psychology"
-  },
-  "cyberpsychology, behavior, and social networking": {
-    "id": "https://openalex.org/S118036144",
-    "display_name": "Cyberpsychology Behavior and Social Networking"
-  },
-  "demographic research": {
-    "id": "https://openalex.org/S184793761",
-    "display_name": "Demographic Research"
-  },
-  "demography": {
-    "id": "https://openalex.org/S30543418",
-    "display_name": "Demography"
-  },
-  "development and psychopathology": {
-    "id": "https://openalex.org/S6115874",
-    "display_name": "Development and Psychopathology"
-  },
-  "developmental brain research": {
-    "id": "https://openalex.org/S20757867",
-    "display_name": "Developmental Brain Research"
-  },
   "developmental cognitive neuroscience": {
     "id": "https://openalex.org/S176508836",
     "display_name": "Developmental Cognitive Neuroscience"
-  },
-  "developmental psychobiology": {
-    "id": "https://openalex.org/S119146558",
-    "display_name": "Developmental Psychobiology"
-  },
-  "developmental psychology": {
-    "id": "https://openalex.org/S126635229",
-    "display_name": "Developmental Psychology"
-  },
-  "developmental science": {
-    "id": "https://openalex.org/S154906575",
-    "display_name": "Developmental Science"
-  },
-  "deviant behavior": {
-    "id": "https://openalex.org/S113184965",
-    "display_name": "Deviant Behavior"
-  },
-  "diabetes": {
-    "id": "https://openalex.org/S129060628",
-    "display_name": "Diabetes"
-  },
-  "diabetes therapy": {
-    "id": "https://openalex.org/S16535137",
-    "display_name": "Diabetes Therapy"
-  },
-  "diagnostica": {
-    "id": "https://openalex.org/S191847413",
-    "display_name": "Diagnostica"
-  },
-  "drug and alcohol dependence": {
-    "id": "https://openalex.org/S109998069",
-    "display_name": "Drug and Alcohol Dependence"
-  },
-  "dysphagia": {
-    "id": "https://openalex.org/S152176358",
-    "display_name": "Dysphagia"
-  },
-  "ebiomedicine": {
-    "id": "https://openalex.org/S2531685872",
-    "display_name": "EBioMedicine"
-  },
-  "ear and hearing": {
-    "id": "https://openalex.org/S42775958",
-    "display_name": "Ear and Hearing"
-  },
-  "early child development and care": {
-    "id": "https://openalex.org/S145930022",
-    "display_name": "Early Child Development and Care"
-  },
-  "early childhood education journal": {
-    "id": "https://openalex.org/S22313829",
-    "display_name": "Early Childhood Education Journal"
-  },
-  "early childhood research quarterly": {
-    "id": "https://openalex.org/S114141255",
-    "display_name": "Early Childhood Research Quarterly"
-  },
-  "early human development": {
-    "id": "https://openalex.org/S124424368",
-    "display_name": "Early Human Development"
-  },
-  "econometrica": {
-    "id": "https://openalex.org/S95464858",
-    "display_name": "Econometrica"
-  },
-  "economic inquiry": {
-    "id": "https://openalex.org/S206615888",
-    "display_name": "Economic Inquiry"
-  },
-  "economics letters": {
-    "id": "https://openalex.org/S36178057",
-    "display_name": "Economics Letters"
-  },
-  "economics of education review": {
-    "id": "https://openalex.org/S4888523",
-    "display_name": "Economics of Education Review"
-  },
-  "education  training": {
-    "id": "https://openalex.org/S2764459744",
-    "display_name": "Education + Training"
-  },
-  "education and training in developmental disabilities": {
-    "id": "https://openalex.org/S165167377",
-    "display_name": "Education and training in developmental disabilities"
   },
   "education and training in mental retardation and developmental disabilities": {
     "id": "https://openalex.org/S105317937",
@@ -2226,14 +2058,6 @@
     "id": "https://openalex.org/S147547362",
     "display_name": "Socio-Economic Review"
   },
-  "communications of the association for information systems": {
-    "id": "https://openalex.org/S4210239688",
-    "display_name": "Communications of the Association for Information Systems"
-  },
-  "community college review": {
-    "id": "https://openalex.org/S73080522",
-    "display_name": "Community College Review"
-  },
   "electroencephalography and clinical neurophysiology": {
     "id": "https://openalex.org/S22656279",
     "display_name": "Electroencephalography and Clinical Neurophysiology"
@@ -2486,10 +2310,6 @@
     "id": "https://openalex.org/S186282544",
     "display_name": "Toxicological Sciences"
   },
-  "ecology and evolution": {
-    "id": "https://openalex.org/S2482021738",
-    "display_name": "Ecology and Evolution"
-  },
   "social science research": {
     "id": "https://openalex.org/S59311786",
     "display_name": "Social Science Research"
@@ -2505,10 +2325,6 @@
   "journal of speech and hearing disorders": {
     "id": "https://openalex.org/S2755213894",
     "display_name": "Journal of Speech and Hearing Disorders"
-  },
-  "crisis": {
-    "id": "https://openalex.org/S38377033",
-    "display_name": "Crisis"
   },
   "food policy": {
     "id": "https://openalex.org/S63571384",
@@ -2612,12 +2428,6 @@
   "the journal of pediatrics": {
     "id": "https://openalex.org/S3774022",
     "display_name": "The Journal of Pediatrics"
-  },
-  "cortex": {
-    "id": null
-  },
-  "eastern illinois university": {
-    "id": null
   },
   "economic systems": {
     "id": null
@@ -2782,10 +2592,6 @@
     "id": "https://openalex.org/S119722071",
     "display_name": "Annals of Internal Medicine"
   },
-  "early intervention in psychiatry": {
-    "id": "https://openalex.org/S130551847",
-    "display_name": "Early Intervention in Psychiatry"
-  },
   "human factors: the journal of the human factors and ergonomics society": {
     "id": "https://openalex.org/S83386566",
     "display_name": "Human Factors The Journal of the Human Factors and Ergonomics Society"
@@ -2914,9 +2720,6 @@
     "display_name": "Journal of Biological Chemistry"
   },
   "linguistic variation: models and methods": {
-    "id": null
-  },
-  "communications in computer and information science": {
     "id": null
   },
   "journal of clinical child & adolescent psychology": {
@@ -3675,5 +3478,414 @@
     "id": "https://openalex.org/S68257882",
     "display_name": "Communication Education",
     "checked": "2026-11-23"
+  },
+  "accident analysis & prevention": {
+    "id": "https://openalex.org/S188336720",
+    "display_name": "Accident Analysis & Prevention",
+    "checked": "2026-11-30"
+  },
+  "american journal of respiratory and critical care medicine": {
+    "id": "https://openalex.org/S93356601",
+    "display_name": "American Journal of Respiratory and Critical Care Medicine",
+    "checked": "2026-11-30"
+  },
+  "brain and behavior": {
+    "id": "https://openalex.org/S2764450051",
+    "display_name": "Brain and Behavior",
+    "checked": "2026-11-30"
+  },
+  "counseling and values": {
+    "id": "https://openalex.org/S2764398103",
+    "display_name": "Counseling and Values",
+    "checked": "2026-11-30"
+  },
+  "digital journalism": {
+    "id": "https://openalex.org/S2764497610",
+    "display_name": "Digital Journalism",
+    "checked": "2026-11-30"
+  },
+  "european psychiatry": {
+    "id": "https://openalex.org/S87202501",
+    "display_name": "European Psychiatry",
+    "checked": "2026-11-30"
+  },
+  "information technology and management": {
+    "id": "https://openalex.org/S122922407",
+    "display_name": "Information Technology and Management",
+    "checked": "2026-11-30"
+  },
+  "information and software technology": {
+    "id": "https://openalex.org/S205010575",
+    "display_name": "Information and Software Technology",
+    "checked": "2026-11-30"
+  },
+  "international journal of language & communication disorders": {
+    "id": "https://openalex.org/S119771102",
+    "display_name": "International Journal of Language & Communication Disorders",
+    "checked": "2026-11-30"
+  },
+  "international journal of medical sciences": {
+    "id": "https://openalex.org/S46225466",
+    "display_name": "International Journal of Medical Sciences",
+    "checked": "2026-11-30"
+  },
+  "international journal of psychophysiology": {
+    "id": "https://openalex.org/S129135363",
+    "display_name": "International Journal of Psychophysiology",
+    "checked": "2026-11-30"
+  },
+  "international security": {
+    "id": "https://openalex.org/S99767407",
+    "display_name": "International Security",
+    "checked": "2026-11-30"
+  },
+  "journal of accounting research": {
+    "id": "https://openalex.org/S111116695",
+    "display_name": "Journal of Accounting Research",
+    "checked": "2026-11-30"
+  },
+  "journal of cellular and molecular medicine": {
+    "id": "https://openalex.org/S76698325",
+    "display_name": "Journal of Cellular and Molecular Medicine",
+    "checked": "2026-11-30"
+  },
+  "journal of clinical medicine": {
+    "id": "https://openalex.org/S2737969411",
+    "display_name": "Journal of Clinical Medicine",
+    "checked": "2026-11-30"
+  },
+  "journal of condensed matter nuclear science": {
+    "id": "https://openalex.org/S5406984507",
+    "display_name": "Journal of Condensed Matter Nuclear Science",
+    "checked": "2026-11-30"
+  },
+  "journal of magnetic resonance imaging": {
+    "id": "https://openalex.org/S132538424",
+    "display_name": "Journal of Magnetic Resonance Imaging",
+    "checked": "2026-11-30"
+  },
+  "journal of public health": {
+    "id": null,
+    "checked": "2026-11-30"
+  },
+  "journal of social service research": {
+    "id": "https://openalex.org/S101378441",
+    "display_name": "Journal of Social Service Research",
+    "checked": "2026-11-30"
+  },
+  "laterality: asymmetries of body, brain and cognition": {
+    "id": "https://openalex.org/S4210177264",
+    "display_name": "Laterality Asymmetries of Body Brain and Cognition",
+    "checked": "2026-11-30"
+  },
+  "legal and criminological psychology": {
+    "id": "https://openalex.org/S93656081",
+    "display_name": "Legal and Criminological Psychology",
+    "checked": "2026-11-30"
+  },
+  "metacognition and learning": {
+    "id": "https://openalex.org/S13069421",
+    "display_name": "Metacognition and Learning",
+    "checked": "2026-11-30"
+  },
+  "neuroscience": {
+    "id": null,
+    "checked": "2026-11-30"
+  },
+  "oncotargets and therapy": {
+    "id": "https://openalex.org/S120324992",
+    "display_name": "OncoTargets and Therapy",
+    "checked": "2026-11-30"
+  },
+  "plos medicine": {
+    "id": "https://openalex.org/S197939330",
+    "display_name": "PLoS Medicine",
+    "checked": "2026-11-30"
+  },
+  "parkinsonism & related disorders": {
+    "id": "https://openalex.org/S147691530",
+    "display_name": "Parkinsonism & Related Disorders",
+    "checked": "2026-11-30"
+  },
+  "patient preference and adherence": {
+    "id": "https://openalex.org/S66639021",
+    "display_name": "Patient Preference and Adherence",
+    "checked": "2026-11-30"
+  },
+  "pharmacogenomics": {
+    "id": "https://openalex.org/S190377370",
+    "display_name": "Pharmacogenomics",
+    "checked": "2026-11-30"
+  },
+  "proceedings of the human factors and ergonomics society annual meeting": {
+    "id": "https://openalex.org/S4210176815",
+    "display_name": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+    "checked": "2026-11-30"
+  },
+  "psychology of women quarterly": {
+    "id": "https://openalex.org/S30211177",
+    "display_name": "Psychology of Women Quarterly",
+    "checked": "2026-11-30"
+  },
+  "texts, transmissions, receptions": {
+    "id": null,
+    "checked": "2026-11-30"
+  },
+  "the journals of gerontology: series a": {
+    "id": "https://openalex.org/S969433497",
+    "display_name": "The Journals of Gerontology Series A",
+    "checked": "2026-11-30"
+  },
+  "tumor biology": {
+    "id": "https://openalex.org/S12644804",
+    "display_name": "Tumor Biology",
+    "checked": "2026-11-30"
+  },
+  "communication research": {
+    "id": "https://openalex.org/S28604305",
+    "display_name": "Communication Research",
+    "checked": "2026-11-30"
+  },
+  "communication research reports": {
+    "id": "https://openalex.org/S91956071",
+    "display_name": "Communication Research Reports",
+    "checked": "2026-11-30"
+  },
+  "communications in computer and information science": {
+    "id": null,
+    "checked": "2026-11-30"
+  },
+  "communications of the association for information systems": {
+    "id": "https://openalex.org/S4210239688",
+    "display_name": "Communications of the Association for Information Systems",
+    "checked": "2026-11-30"
+  },
+  "community college review": {
+    "id": "https://openalex.org/S73080522",
+    "display_name": "Community College Review",
+    "checked": "2026-11-30"
+  },
+  "comparative education review": {
+    "id": "https://openalex.org/S168329810",
+    "display_name": "Comparative Education Review",
+    "checked": "2026-11-30"
+  },
+  "comparative political studies": {
+    "id": "https://openalex.org/S105556297",
+    "display_name": "Comparative Political Studies",
+    "checked": "2026-11-30"
+  },
+  "complementary therapies in medicine": {
+    "id": "https://openalex.org/S7715451",
+    "display_name": "Complementary Therapies in Medicine",
+    "checked": "2026-11-30"
+  },
+  "computers & education": {
+    "id": "https://openalex.org/S4210172634",
+    "display_name": "Computers & Education",
+    "checked": "2026-11-30"
+  },
+  "computers in human behavior": {
+    "id": "https://openalex.org/S204030396",
+    "display_name": "Computers in Human Behavior",
+    "checked": "2026-11-30"
+  },
+  "consciousness and cognition": {
+    "id": "https://openalex.org/S75102731",
+    "display_name": "Consciousness and Cognition",
+    "checked": "2026-11-30"
+  },
+  "contemporary educational psychology": {
+    "id": "https://openalex.org/S64506217",
+    "display_name": "Contemporary Educational Psychology",
+    "checked": "2026-11-30"
+  },
+  "cortex": {
+    "id": null,
+    "checked": "2026-11-30"
+  },
+  "creativity research journal": {
+    "id": "https://openalex.org/S9211381",
+    "display_name": "Creativity Research Journal",
+    "checked": "2026-11-30"
+  },
+  "crime & delinquency": {
+    "id": "https://openalex.org/S75692751",
+    "display_name": "Crime & Delinquency",
+    "checked": "2026-11-30"
+  },
+  "crime science": {
+    "id": "https://openalex.org/S2495265100",
+    "display_name": "Crime Science",
+    "checked": "2026-11-30"
+  },
+  "criminology": {
+    "id": "https://openalex.org/S67613863",
+    "display_name": "Criminology",
+    "checked": "2026-11-30"
+  },
+  "crisis": {
+    "id": "https://openalex.org/S38377033",
+    "display_name": "Crisis",
+    "checked": "2026-11-30"
+  },
+  "cultural diversity & ethnic minority psychology": {
+    "id": "https://openalex.org/S13068289",
+    "display_name": "Cultural Diversity & Ethnic Minority Psychology",
+    "checked": "2026-11-30"
+  },
+  "current biology": {
+    "id": "https://openalex.org/S128425624",
+    "display_name": "Current Biology",
+    "checked": "2026-11-30"
+  },
+  "current psychology": {
+    "id": "https://openalex.org/S203585231",
+    "display_name": "Current Psychology",
+    "checked": "2026-11-30"
+  },
+  "cyberpsychology, behavior, and social networking": {
+    "id": "https://openalex.org/S118036144",
+    "display_name": "Cyberpsychology Behavior and Social Networking",
+    "checked": "2026-11-30"
+  },
+  "demographic research": {
+    "id": "https://openalex.org/S184793761",
+    "display_name": "Demographic Research",
+    "checked": "2026-11-30"
+  },
+  "demography": {
+    "id": "https://openalex.org/S30543418",
+    "display_name": "Demography",
+    "checked": "2026-11-30"
+  },
+  "development and psychopathology": {
+    "id": "https://openalex.org/S6115874",
+    "display_name": "Development and Psychopathology",
+    "checked": "2026-11-30"
+  },
+  "developmental brain research": {
+    "id": "https://openalex.org/S20757867",
+    "display_name": "Developmental Brain Research",
+    "checked": "2026-11-30"
+  },
+  "developmental psychobiology": {
+    "id": "https://openalex.org/S119146558",
+    "display_name": "Developmental Psychobiology",
+    "checked": "2026-11-30"
+  },
+  "developmental psychology": {
+    "id": "https://openalex.org/S126635229",
+    "display_name": "Developmental Psychology",
+    "checked": "2026-11-30"
+  },
+  "developmental science": {
+    "id": "https://openalex.org/S154906575",
+    "display_name": "Developmental Science",
+    "checked": "2026-11-30"
+  },
+  "deviant behavior": {
+    "id": "https://openalex.org/S113184965",
+    "display_name": "Deviant Behavior",
+    "checked": "2026-11-30"
+  },
+  "diabetes": {
+    "id": "https://openalex.org/S129060628",
+    "display_name": "Diabetes",
+    "checked": "2026-11-30"
+  },
+  "diabetes therapy": {
+    "id": "https://openalex.org/S16535137",
+    "display_name": "Diabetes Therapy",
+    "checked": "2026-11-30"
+  },
+  "diagnostica": {
+    "id": "https://openalex.org/S191847413",
+    "display_name": "Diagnostica",
+    "checked": "2026-11-30"
+  },
+  "drug and alcohol dependence": {
+    "id": "https://openalex.org/S109998069",
+    "display_name": "Drug and Alcohol Dependence",
+    "checked": "2026-11-30"
+  },
+  "dysphagia": {
+    "id": "https://openalex.org/S152176358",
+    "display_name": "Dysphagia",
+    "checked": "2026-11-30"
+  },
+  "ebiomedicine": {
+    "id": "https://openalex.org/S2531685872",
+    "display_name": "EBioMedicine",
+    "checked": "2026-11-30"
+  },
+  "ear and hearing": {
+    "id": "https://openalex.org/S42775958",
+    "display_name": "Ear and Hearing",
+    "checked": "2026-11-30"
+  },
+  "early child development and care": {
+    "id": "https://openalex.org/S145930022",
+    "display_name": "Early Child Development and Care",
+    "checked": "2026-11-30"
+  },
+  "early childhood education journal": {
+    "id": "https://openalex.org/S22313829",
+    "display_name": "Early Childhood Education Journal",
+    "checked": "2026-11-30"
+  },
+  "early childhood research quarterly": {
+    "id": "https://openalex.org/S114141255",
+    "display_name": "Early Childhood Research Quarterly",
+    "checked": "2026-11-30"
+  },
+  "early human development": {
+    "id": "https://openalex.org/S124424368",
+    "display_name": "Early Human Development",
+    "checked": "2026-11-30"
+  },
+  "early intervention in psychiatry": {
+    "id": "https://openalex.org/S130551847",
+    "display_name": "Early Intervention in Psychiatry",
+    "checked": "2026-11-30"
+  },
+  "eastern illinois university": {
+    "id": null,
+    "checked": "2026-11-30"
+  },
+  "ecology and evolution": {
+    "id": "https://openalex.org/S2482021738",
+    "display_name": "Ecology and Evolution",
+    "checked": "2026-11-30"
+  },
+  "econometrica": {
+    "id": "https://openalex.org/S95464858",
+    "display_name": "Econometrica",
+    "checked": "2026-11-30"
+  },
+  "economic inquiry": {
+    "id": "https://openalex.org/S206615888",
+    "display_name": "Economic Inquiry",
+    "checked": "2026-11-30"
+  },
+  "economics letters": {
+    "id": "https://openalex.org/S36178057",
+    "display_name": "Economics Letters",
+    "checked": "2026-11-30"
+  },
+  "economics of education review": {
+    "id": "https://openalex.org/S4888523",
+    "display_name": "Economics of Education Review",
+    "checked": "2026-11-30"
+  },
+  "education  training": {
+    "id": "https://openalex.org/S2764459744",
+    "display_name": "Education + Training",
+    "checked": "2026-11-30"
+  },
+  "education and training in developmental disabilities": {
+    "id": "https://openalex.org/S165167377",
+    "display_name": "Education and training in developmental disabilities",
+    "checked": "2026-11-30"
   }
 }
