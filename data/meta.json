@@ -1,31 +1,122 @@
 {
-  "last_updated": "2026-11-13T12:58:11.991426+00:00",
-  "n_originals": 2346,
-  "n_originals_eligible": 2347,
-  "n_replications": 2535,
+  "last_updated": "2026-11-30T04:24:05.521233+00:00",
+  "n_originals": 2452,
+  "n_originals_eligible": 2466,
+  "n_replications": 2661,
   "outcome_counts": {
-    "successful": 992,
-    "failed": 941,
-    "mixed": 602
+    "failed": 1019,
+    "successful": 1011,
+    "mixed": 631
   },
   "pub_status_counts": {
-    "individual": 2083,
-    "large_project": 452
+    "individual": 2197,
+    "large_project": 464
   },
   "partial_run": true,
   "excluded_originals": [
     {
-      "doi": "10.1080/10705519909540118",
+      "doi": "10.1016/s0165-4101(97)00017-7",
       "reason": "own_fetch_failed",
-      "title": "Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives",
-      "author": "Hu, L.; Bentler, P. M.",
-      "year": 1999
+      "title": "Earnings management to avoid earnings decreases and losses",
+      "author": "Burgstahler, D.; Dichev, I.",
+      "year": 1997
+    },
+    {
+      "doi": "10.1037/0003-066x.60.5.410",
+      "reason": "own_fetch_failed",
+      "title": "Positive Psychology Progress: Empirical Validation of Interventions.",
+      "author": "Seligman, M. E. P.; Steen, T. A.; Park, N.; Peterson, C.",
+      "year": 2005
+    },
+    {
+      "doi": "10.1037/h0054651",
+      "reason": "own_fetch_failed",
+      "title": "Studies of interference in serial verbal reactions.",
+      "author": "Stroop, J. R.",
+      "year": 1935
+    },
+    {
+      "doi": "10.1038/nature01960",
+      "reason": "own_fetch_failed",
+      "title": "Small molecule activators of sirtuins extend Saccharomyces cerevisiae lifespan",
+      "author": "Howitz, K. T.; Bitterman, K. J.; Cohen, H. Y.; Lamming, D. W.; Lavu, S.; Wood, J. G., \u2026 (+6)",
+      "year": 2003
+    },
+    {
+      "doi": "10.1080/009262300278597",
+      "reason": "own_fetch_failed",
+      "title": "The Female Sexual Function Index (FSFI): A Multidimensional Self-Report Instrument for the Assessment of Female Sexual Function",
+      "author": "Rosen, C. Brown, J. Heiman, S. Leib, R.",
+      "year": 2000
+    },
+    {
+      "doi": "10.1080/10864415.2003.11044275",
+      "reason": "own_fetch_failed",
+      "title": "Consumer Acceptance of Electronic Commerce: Integrating Trust and Risk with the Technology Acceptance Model",
+      "author": "Pavlou, P. A.",
+      "year": 2003
+    },
+    {
+      "doi": "10.1111/1540-6237.8402002",
+      "reason": "own_fetch_failed",
+      "title": "Social Vulnerability to Environmental Hazards",
+      "author": "Cutter, S. L.; Boruff, B. J.; Shirley, W. L.",
+      "year": 2003
+    },
+    {
+      "doi": "10.1111/j.1083-6101.2007.00367.x",
+      "reason": "own_fetch_failed",
+      "title": "The Benefits of Facebook \u201cFriends:\u201d Social Capital and College Students\u2019 Use of Online Social Network Sites",
+      "author": "Ellison, N. B.; Steinfield, C.; Lampe, C.",
+      "year": 2007
+    },
+    {
+      "doi": "10.1111/j.1467-8624.2007.00995.x",
+      "reason": "own_fetch_failed",
+      "title": "Implicit Theories of Intelligence Predict Achievement Across an Adolescent Transition: A Longitudinal Study and an Intervention",
+      "author": "Blackwell, L. S.; Trzesniewski, K. H.; Dweck, C. S.",
+      "year": 2007
+    },
+    {
+      "doi": "10.1111/j.1540-6261.2006.00885.x",
+      "reason": "own_fetch_failed",
+      "title": "Investor Sentiment and the Cross\u2010Section of Stock Returns",
+      "author": "BAKER, M.; WURGLER, J.",
+      "year": 2006
+    },
+    {
+      "doi": "10.1509/jmkg.73.3.052",
+      "reason": "own_fetch_failed",
+      "title": "Brand Experience: What is It? How is it Measured? Does it Affect Loyalty?",
+      "author": "Brakus, J. J.; Schmitt, B. H.; Zarantonello, L.",
+      "year": 2009
+    },
+    {
+      "doi": "10.18653/v1/2020.findings-emnlp.139",
+      "reason": "own_fetch_failed",
+      "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+      "author": "Feng, Z.; Guo, D.; Tang, D.; Duan, N.; Feng, X.; Gong, M., \u2026 (+5)",
+      "year": 2020
+    },
+    {
+      "doi": "10.2307/249688",
+      "reason": "own_fetch_failed",
+      "title": "Computer Self-Efficacy: Development of a Measure and Initial Test",
+      "author": "Compeau, D. R.; Higgins, C. A.",
+      "year": 1995
+    },
+    {
+      "doi": "10.2307/3250921",
+      "reason": "own_fetch_failed",
+      "title": "Understanding Information Systems Continuance: An Expectation-Confirmation Model1",
+      "author": "Bhattacherjee, A.",
+      "year": 2001
     }
   ],
-  "n_pairs_excluded": 1,
+  "n_pairs_excluded": 15,
   "rep_fetch_failed_attempts": 0,
   "n_fetch_error_dois": 0,
   "fetch_error_dois": [],
   "originals_errored": 0,
-  "originals_skipped": 1
+  "originals_skipped": 14
 }

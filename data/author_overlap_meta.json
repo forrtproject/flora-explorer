@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-13T06:17:21Z",
+  "last_updated": "2026-11-30T06:25:56Z",
   "n_total": {
-    "replication": 2638,
-    "reproduction-numerical": 220,
-    "reproduction-robustness": 84
+    "replication": 2764,
+    "reproduction-numerical": 223,
+    "reproduction-robustness": 87
   },
   "source": "scripts/compute_author_overlap.py"
 }
