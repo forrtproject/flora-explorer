@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-30T11:10:29.161105+00:00",
-  "n_rows": 3022,
-  "n_with_omc": 2844,
+  "last_updated": "2026-12-07T11:09:28.229591+00:00",
+  "n_rows": 3050,
+  "n_with_omc": 2877,
   "measure": "lifetime cited_by_count / works_count",
   "min_works": 20,
   "placeholder_min_citations": 100,
   "placeholder_max_share": 0.1,
   "n_set_aside": {
-    "too_few_papers": 0,
+    "too_few_papers": 2,
     "placeholder_record": 0
   },
   "source": "OpenAlex Sources API (cited_by_count / works_count)"

@@ -14,155 +14,6 @@
     "id": "https://openalex.org/S176508836",
     "display_name": "Developmental Cognitive Neuroscience"
   },
-  "education and training in mental retardation and developmental disabilities": {
-    "id": "https://openalex.org/S105317937",
-    "display_name": "Education and training in mental retardation and developmental disabilities"
-  },
-  "education and treatment of children": {
-    "id": "https://openalex.org/S144739066",
-    "display_name": "Education and Treatment of Children"
-  },
-  "educational evaluation and policy analysis": {
-    "id": "https://openalex.org/S138127711",
-    "display_name": "Educational Evaluation and Policy Analysis"
-  },
-  "educational psychologist": {
-    "id": "https://openalex.org/S168863630",
-    "display_name": "Educational Psychologist"
-  },
-  "educational researcher": {
-    "id": "https://openalex.org/S55175622",
-    "display_name": "Educational Researcher"
-  },
-  "educational studies in mathematics": {
-    "id": "https://openalex.org/S119483640",
-    "display_name": "Educational Studies in Mathematics"
-  },
-  "emotion": {
-    "id": "https://openalex.org/S118198609",
-    "display_name": "Emotion"
-  },
-  "emotion review": {
-    "id": "https://openalex.org/S47098207",
-    "display_name": "Emotion Review"
-  },
-  "episteme": {
-    "id": "https://openalex.org/S116734912",
-    "display_name": "Episteme"
-  },
-  "ergonomics": {
-    "id": "https://openalex.org/S72159247",
-    "display_name": "Ergonomics"
-  },
-  "european economic review": {
-    "id": "https://openalex.org/S69338747",
-    "display_name": "European Economic Review"
-  },
-  "european journal of neuroscience": {
-    "id": "https://openalex.org/S171130801",
-    "display_name": "European Journal of Neuroscience"
-  },
-  "european journal of pain": {
-    "id": "https://openalex.org/S143744428",
-    "display_name": "European Journal of Pain"
-  },
-  "european journal of personality": {
-    "id": "https://openalex.org/S13823553",
-    "display_name": "European Journal of Personality"
-  },
-  "european journal of psychotraumatology": {
-    "id": "https://openalex.org/S2737785665",
-    "display_name": "European journal of psychotraumatology"
-  },
-  "european journal of social psychology": {
-    "id": "https://openalex.org/S10288104",
-    "display_name": "European Journal of Social Psychology"
-  },
-  "european journal of sport science": {
-    "id": "https://openalex.org/S18135458",
-    "display_name": "European Journal of Sport Science"
-  },
-  "european review of agricultural economics": {
-    "id": "https://openalex.org/S32361082",
-    "display_name": "European Review of Agricultural Economics"
-  },
-  "european sociological review": {
-    "id": "https://openalex.org/S159327246",
-    "display_name": "European Sociological Review"
-  },
-  "evaluating second language education": {
-    "id": null
-  },
-  "evaluation and program planning": {
-    "id": "https://openalex.org/S1842953",
-    "display_name": "Evaluation and Program Planning"
-  },
-  "evolution and human behavior": {
-    "id": "https://openalex.org/S148068116",
-    "display_name": "Evolution and Human Behavior"
-  },
-  "evolutionary behavioral sciences": {
-    "id": "https://openalex.org/S2764473005",
-    "display_name": "Evolutionary Behavioral Sciences"
-  },
-  "exceptional children": {
-    "id": "https://openalex.org/S93932044",
-    "display_name": "Exceptional Children"
-  },
-  "experimental brain research": {
-    "id": "https://openalex.org/S45281609",
-    "display_name": "Experimental Brain Research"
-  },
-  "experimental economics": {
-    "id": "https://openalex.org/S181493553",
-    "display_name": "Experimental Economics"
-  },
-  "experimental philosophy": {
-    "id": null
-  },
-  "experimental physiology": {
-    "id": "https://openalex.org/S65894173",
-    "display_name": "Experimental Physiology"
-  },
-  "families in society: the journal of contemporary social services": {
-    "id": "https://openalex.org/S2764619794",
-    "display_name": "Families in Society The Journal of Contemporary Social Services"
-  },
-  "financial accountability & management": {
-    "id": "https://openalex.org/S178634671",
-    "display_name": "Financial Accountability and Management"
-  },
-  "findings of the association for computational linguistics: emnlp 2020": {
-    "id": null
-  },
-  "focus on autism and other developmental disabilities": {
-    "id": "https://openalex.org/S37614297",
-    "display_name": "Focus on Autism and Other Developmental Disabilities"
-  },
-  "foreign language annals": {
-    "id": "https://openalex.org/S134096877",
-    "display_name": "Foreign Language Annals"
-  },
-  "frontiers in aging neuroscience": {
-    "id": "https://openalex.org/S118428158",
-    "display_name": "Frontiers in Aging Neuroscience"
-  },
-  "frontiers in human neuroscience": {
-    "id": "https://openalex.org/S146364893",
-    "display_name": "Frontiers in Human Neuroscience"
-  },
-  "frontiers in pediatrics": {
-    "id": "https://openalex.org/S2596117549",
-    "display_name": "Frontiers in Pediatrics"
-  },
-  "frontiers in psychiatry": {
-    "id": "https://openalex.org/S92766711",
-    "display_name": "Frontiers in Psychiatry"
-  },
-  "frontiers in psychology": {
-    "id": "https://openalex.org/S9692511",
-    "display_name": "Frontiers in Psychology"
-  },
   "g3 genesgenomesgenetics": {
     "id": null
   },
@@ -2058,10 +1909,6 @@
     "id": "https://openalex.org/S147547362",
     "display_name": "Socio-Economic Review"
   },
-  "electroencephalography and clinical neurophysiology": {
-    "id": "https://openalex.org/S22656279",
-    "display_name": "Electroencephalography and Clinical Neurophysiology"
-  },
   "global environmental change": {
     "id": "https://openalex.org/S130750583",
     "display_name": "Global Environmental Change"
@@ -2236,10 +2083,6 @@
     "id": "https://openalex.org/S19400212",
     "display_name": "Motivation and Emotion"
   },
-  "educational technology research and development": {
-    "id": "https://openalex.org/S114840262",
-    "display_name": "Educational Technology Research and Development"
-  },
   "journal of emotional and behavioral disorders": {
     "id": "https://openalex.org/S24815079",
     "display_name": "Journal of Emotional and Behavioral Disorders"
@@ -2282,10 +2125,6 @@
     "id": "https://openalex.org/S2739021930",
     "display_name": "Sociological Science"
   },
-  "european journal of information systems": {
-    "id": "https://openalex.org/S116712389",
-    "display_name": "European Journal of Information Systems"
-  },
   "jci insight": {
     "id": "https://openalex.org/S2764964142",
     "display_name": "JCI Insight"
@@ -2326,14 +2165,6 @@
     "id": "https://openalex.org/S2755213894",
     "display_name": "Journal of Speech and Hearing Disorders"
   },
-  "food policy": {
-    "id": "https://openalex.org/S63571384",
-    "display_name": "Food Policy"
-  },
-  "food quality and preference": {
-    "id": "https://openalex.org/S194662844",
-    "display_name": "Food Quality and Preference"
-  },
   "international journal of clinical and experimental hypnosis": {
     "id": "https://openalex.org/S148639273",
     "display_name": "International Journal of Clinical and Experimental Hypnosis"
@@ -2356,10 +2187,6 @@
   },
   "concepts in thermal physics": {
     "id": null
-  },
-  "european journal of political economy": {
-    "id": "https://openalex.org/S100134864",
-    "display_name": "European Journal of Political Economy"
   },
   "hematology, transfusion and cell therapy": {
     "id": "https://openalex.org/S2898598332",
@@ -2430,12 +2257,6 @@
     "display_name": "The Journal of Pediatrics"
   },
   "economic systems": {
-    "id": null
-  },
-  "educational psychology": {
-    "id": null
-  },
-  "experimental psychology": {
     "id": null
   },
   "gesellschaft f\u00fcr informatik e.v.": {
@@ -2560,14 +2381,6 @@
     "id": "https://openalex.org/S9652748",
     "display_name": "International Journal for the Psychology of Religion"
   },
-  "entrepreneurship theory and practice": {
-    "id": "https://openalex.org/S187626162",
-    "display_name": "Entrepreneurship Theory and Practice"
-  },
-  "evolution": {
-    "id": "https://openalex.org/S87560609",
-    "display_name": "Evolution"
-  },
   "journal of behavioral addictions": {
     "id": "https://openalex.org/S2764456207",
     "display_name": "Journal of Behavioral Addictions"
@@ -2629,9 +2442,6 @@
   "pediatric exercise science": {
     "id": "https://openalex.org/S83692137",
     "display_name": "Pediatric Exercise Science"
-  },
-  "elsevier bv": {
-    "id": null
   },
   "genomics & informatics": {
     "id": "https://openalex.org/S2764452186",
@@ -2710,10 +2520,6 @@
   "medrxiv": {
     "id": "https://openalex.org/S3005729997",
     "display_name": "medRxiv"
-  },
-  "emerging adulthood": {
-    "id": "https://openalex.org/S2764542025",
-    "display_name": "Emerging Adulthood"
   },
   "journal of biological chemistry": {
     "id": "https://openalex.org/S140251998",
@@ -3887,5 +3693,295 @@
     "id": "https://openalex.org/S165167377",
     "display_name": "Education and training in developmental disabilities",
     "checked": "2026-11-30"
+  },
+  "international business & economics research journal iber": {
+    "id": "https://openalex.org/S2736813639",
+    "display_name": "International Business & Economics Research Journal (IBER)",
+    "checked": "2026-12-07"
+  },
+  "international journal of mental health and addiction": {
+    "id": "https://openalex.org/S47841752",
+    "display_name": "International Journal of Mental Health and Addiction",
+    "checked": "2026-12-07"
+  },
+  "journal of clinical oncology": {
+    "id": "https://openalex.org/S15137598",
+    "display_name": "Journal of Clinical Oncology",
+    "checked": "2026-12-07"
+  },
+  "journal of experimental psychology applied": {
+    "id": "https://openalex.org/S79587319",
+    "display_name": "Journal of Experimental Psychology Applied",
+    "checked": "2026-12-07"
+  },
+  "journal of pragmatics": {
+    "id": "https://openalex.org/S186034587",
+    "display_name": "Journal of Pragmatics",
+    "checked": "2026-12-07"
+  },
+  "legislative studies quarterly": {
+    "id": "https://openalex.org/S48869744",
+    "display_name": "Legislative Studies Quarterly",
+    "checked": "2026-12-07"
+  },
+  "psychology, health & medicine": {
+    "id": "https://openalex.org/S111098860",
+    "display_name": "Psychology Health & Medicine",
+    "checked": "2026-12-07"
+  },
+  "the journal of clinical psychiatry": {
+    "id": "https://openalex.org/S17992710",
+    "display_name": "The Journal of Clinical Psychiatry",
+    "checked": "2026-12-07"
+  },
+  "trends in hearing": {
+    "id": "https://openalex.org/S2764595184",
+    "display_name": "Trends in Hearing",
+    "checked": "2026-12-07"
+  },
+  "education and training in mental retardation and developmental disabilities": {
+    "id": "https://openalex.org/S105317937",
+    "display_name": "Education and training in mental retardation and developmental disabilities",
+    "checked": "2026-12-07"
+  },
+  "education and treatment of children": {
+    "id": "https://openalex.org/S144739066",
+    "display_name": "Education and Treatment of Children",
+    "checked": "2026-12-07"
+  },
+  "educational evaluation and policy analysis": {
+    "id": "https://openalex.org/S138127711",
+    "display_name": "Educational Evaluation and Policy Analysis",
+    "checked": "2026-12-07"
+  },
+  "educational psychologist": {
+    "id": "https://openalex.org/S168863630",
+    "display_name": "Educational Psychologist",
+    "checked": "2026-12-07"
+  },
+  "educational psychology": {
+    "id": null,
+    "checked": "2026-12-07"
+  },
+  "educational researcher": {
+    "id": "https://openalex.org/S55175622",
+    "display_name": "Educational Researcher",
+    "checked": "2026-12-07"
+  },
+  "educational studies in mathematics": {
+    "id": "https://openalex.org/S119483640",
+    "display_name": "Educational Studies in Mathematics",
+    "checked": "2026-12-07"
+  },
+  "educational technology research and development": {
+    "id": "https://openalex.org/S114840262",
+    "display_name": "Educational Technology Research and Development",
+    "checked": "2026-12-07"
+  },
+  "electroencephalography and clinical neurophysiology": {
+    "id": "https://openalex.org/S22656279",
+    "display_name": "Electroencephalography and Clinical Neurophysiology",
+    "checked": "2026-12-07"
+  },
+  "elsevier bv": {
+    "id": null,
+    "checked": "2026-12-07"
+  },
+  "emerging adulthood": {
+    "id": "https://openalex.org/S2764542025",
+    "display_name": "Emerging Adulthood",
+    "checked": "2026-12-07"
+  },
+  "emotion": {
+    "id": "https://openalex.org/S118198609",
+    "display_name": "Emotion",
+    "checked": "2026-12-07"
+  },
+  "emotion review": {
+    "id": "https://openalex.org/S47098207",
+    "display_name": "Emotion Review",
+    "checked": "2026-12-07"
+  },
+  "entrepreneurship theory and practice": {
+    "id": "https://openalex.org/S187626162",
+    "display_name": "Entrepreneurship Theory and Practice",
+    "checked": "2026-12-07"
+  },
+  "episteme": {
+    "id": "https://openalex.org/S116734912",
+    "display_name": "Episteme",
+    "checked": "2026-12-07"
+  },
+  "ergonomics": {
+    "id": "https://openalex.org/S72159247",
+    "display_name": "Ergonomics",
+    "checked": "2026-12-07"
+  },
+  "european economic review": {
+    "id": "https://openalex.org/S69338747",
+    "display_name": "European Economic Review",
+    "checked": "2026-12-07"
+  },
+  "european journal of information systems": {
+    "id": "https://openalex.org/S116712389",
+    "display_name": "European Journal of Information Systems",
+    "checked": "2026-12-07"
+  },
+  "european journal of neuroscience": {
+    "id": "https://openalex.org/S171130801",
+    "display_name": "European Journal of Neuroscience",
+    "checked": "2026-12-07"
+  },
+  "european journal of pain": {
+    "id": "https://openalex.org/S143744428",
+    "display_name": "European Journal of Pain",
+    "checked": "2026-12-07"
+  },
+  "european journal of personality": {
+    "id": "https://openalex.org/S13823553",
+    "display_name": "European Journal of Personality",
+    "checked": "2026-12-07"
+  },
+  "european journal of political economy": {
+    "id": "https://openalex.org/S100134864",
+    "display_name": "European Journal of Political Economy",
+    "checked": "2026-12-07"
+  },
+  "european journal of psychotraumatology": {
+    "id": "https://openalex.org/S2737785665",
+    "display_name": "European Journal of Psychotraumatology",
+    "checked": "2026-12-07"
+  },
+  "european journal of social psychology": {
+    "id": "https://openalex.org/S10288104",
+    "display_name": "European Journal of Social Psychology",
+    "checked": "2026-12-07"
+  },
+  "european journal of sport science": {
+    "id": "https://openalex.org/S18135458",
+    "display_name": "European Journal of Sport Science",
+    "checked": "2026-12-07"
+  },
+  "european review of agricultural economics": {
+    "id": "https://openalex.org/S32361082",
+    "display_name": "European Review of Agricultural Economics",
+    "checked": "2026-12-07"
+  },
+  "european sociological review": {
+    "id": "https://openalex.org/S159327246",
+    "display_name": "European Sociological Review",
+    "checked": "2026-12-07"
+  },
+  "evaluating second language education": {
+    "id": null,
+    "checked": "2026-12-07"
+  },
+  "evaluation and program planning": {
+    "id": "https://openalex.org/S1842953",
+    "display_name": "Evaluation and Program Planning",
+    "checked": "2026-12-07"
+  },
+  "evolution": {
+    "id": "https://openalex.org/S87560609",
+    "display_name": "Evolution",
+    "checked": "2026-12-07"
+  },
+  "evolution and human behavior": {
+    "id": "https://openalex.org/S148068116",
+    "display_name": "Evolution and Human Behavior",
+    "checked": "2026-12-07"
+  },
+  "evolutionary behavioral sciences": {
+    "id": "https://openalex.org/S2764473005",
+    "display_name": "Evolutionary Behavioral Sciences",
+    "checked": "2026-12-07"
+  },
+  "exceptional children": {
+    "id": "https://openalex.org/S93932044",
+    "display_name": "Exceptional Children",
+    "checked": "2026-12-07"
+  },
+  "experimental brain research": {
+    "id": "https://openalex.org/S45281609",
+    "display_name": "Experimental Brain Research",
+    "checked": "2026-12-07"
+  },
+  "experimental economics": {
+    "id": "https://openalex.org/S181493553",
+    "display_name": "Experimental Economics",
+    "checked": "2026-12-07"
+  },
+  "experimental philosophy": {
+    "id": "https://openalex.org/S7407089969",
+    "display_name": "Experimental Philosophy",
+    "checked": "2026-12-07"
+  },
+  "experimental physiology": {
+    "id": "https://openalex.org/S65894173",
+    "display_name": "Experimental Physiology",
+    "checked": "2026-12-07"
+  },
+  "experimental psychology": {
+    "id": null,
+    "checked": "2026-12-07"
+  },
+  "families in society: the journal of contemporary social services": {
+    "id": "https://openalex.org/S2764619794",
+    "display_name": "Families in Society The Journal of Contemporary Social Services",
+    "checked": "2026-12-07"
+  },
+  "financial accountability & management": {
+    "id": "https://openalex.org/S178634671",
+    "display_name": "Financial Accountability and Management",
+    "checked": "2026-12-07"
+  },
+  "findings of the association for computational linguistics: emnlp 2020": {
+    "id": null,
+    "checked": "2026-12-07"
+  },
+  "focus on autism and other developmental disabilities": {
+    "id": "https://openalex.org/S37614297",
+    "display_name": "Focus on Autism and Other Developmental Disabilities",
+    "checked": "2026-12-07"
+  },
+  "food policy": {
+    "id": "https://openalex.org/S63571384",
+    "display_name": "Food Policy",
+    "checked": "2026-12-07"
+  },
+  "food quality and preference": {
+    "id": "https://openalex.org/S194662844",
+    "display_name": "Food Quality and Preference",
+    "checked": "2026-12-07"
+  },
+  "foreign language annals": {
+    "id": "https://openalex.org/S134096877",
+    "display_name": "Foreign Language Annals",
+    "checked": "2026-12-07"
+  },
+  "frontiers in aging neuroscience": {
+    "id": "https://openalex.org/S118428158",
+    "display_name": "Frontiers in Aging Neuroscience",
+    "checked": "2026-12-07"
+  },
+  "frontiers in human neuroscience": {
+    "id": "https://openalex.org/S146364893",
+    "display_name": "Frontiers in Human Neuroscience",
+    "checked": "2026-12-07"
+  },
+  "frontiers in pediatrics": {
+    "id": "https://openalex.org/S2596117549",
+    "display_name": "Frontiers in Pediatrics",
+    "checked": "2026-12-07"
+  },
+  "frontiers in psychiatry": {
+    "id": "https://openalex.org/S92766711",
+    "display_name": "Frontiers in Psychiatry",
+    "checked": "2026-12-07"
+  },
+  "frontiers in psychology": {
+    "id": "https://openalex.org/S9692511",
+    "display_name": "Frontiers in Psychology",
+    "checked": "2026-12-07"
   }
 }
