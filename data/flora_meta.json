@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T06:25:11.755866+00:00",
+  "last_updated": "2026-12-08T06:18:07.709338+00:00",
   "source_url": "https://raw.githubusercontent.com/forrtproject/FReD-data/refs/heads/main/output/flora.csv",
-  "n_rows": 3050,
+  "n_rows": 3077,
   "columns": [
     "doi_o",
     "title_o",
