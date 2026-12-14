@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-07T04:19:25.944741+00:00",
-  "n_originals": 2479,
-  "n_originals_eligible": 2488,
-  "n_replications": 2685,
+  "last_updated": "2026-12-14T04:28:25.907919+00:00",
+  "n_originals": 2519,
+  "n_originals_eligible": 2525,
+  "n_replications": 2727,
   "outcome_counts": {
-    "failed": 1041,
-    "successful": 1013,
-    "mixed": 631
+    "failed": 1071,
+    "successful": 1021,
+    "mixed": 635
   },
   "pub_status_counts": {
-    "individual": 2221,
-    "large_project": 464
+    "individual": 2262,
+    "large_project": 465
   },
   "partial_run": true,
   "excluded_originals": [
@@ -50,38 +50,17 @@
       "year": 1935
     },
     {
-      "doi": "10.1080/009262300278597",
+      "doi": "10.1073/pnas.0905267106",
       "reason": "own_fetch_failed",
-      "title": "The Female Sexual Function Index (FSFI): A Multidimensional Self-Report Instrument for the Assessment of Female Sexual Function",
-      "author": "Rosen, C. Brown, J. Heiman, S. Leib, R.",
-      "year": 2000
-    },
-    {
-      "doi": "10.1111/1540-6237.8402002",
-      "reason": "own_fetch_failed",
-      "title": "Social Vulnerability to Environmental Hazards",
-      "author": "Cutter, S. L.; Boruff, B. J.; Shirley, W. L.",
-      "year": 2003
-    },
-    {
-      "doi": "10.1177/002224299005400403",
-      "reason": "own_fetch_failed",
-      "title": "The Effect of a Market Orientation on Business Profitability",
-      "author": "Narver, J. C.; Slater, S. F.",
-      "year": 1990
-    },
-    {
-      "doi": "10.2307/3250921",
-      "reason": "own_fetch_failed",
-      "title": "Understanding Information Systems Continuance: An Expectation-Confirmation Model1",
-      "author": "Bhattacherjee, A.",
-      "year": 2001
+      "title": "Correspondence of the brain's functional architecture during activation and rest",
+      "author": "Smith, S. M.; Fox, P. T.; Miller, K. L.; Glahn, D. C.; Fox, P. M.; Mackay, C. E., \u2026 (+5)",
+      "year": 2009
     }
   ],
-  "n_pairs_excluded": 10,
+  "n_pairs_excluded": 7,
   "rep_fetch_failed_attempts": 0,
   "n_fetch_error_dois": 0,
   "fetch_error_dois": [],
   "originals_errored": 0,
-  "originals_skipped": 9
+  "originals_skipped": 6
 }
