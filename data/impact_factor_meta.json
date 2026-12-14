@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T11:10:04Z",
-  "n_rows_with_omc": 2652,
-  "input_snapshot": "2026-12-07T11:09:28.229591+00:00",
+  "last_updated": "2026-12-14T11:12:51Z",
+  "n_rows_with_omc": 2690,
+  "input_snapshot": "2026-12-14T11:11:55.222991+00:00",
   "source": "scripts/render_impact_factor.R"
 }

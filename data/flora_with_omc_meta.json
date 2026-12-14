@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T11:09:28.229591+00:00",
-  "n_rows": 3050,
-  "n_with_omc": 2877,
+  "last_updated": "2026-12-14T11:11:55.222991+00:00",
+  "n_rows": 3086,
+  "n_with_omc": 2915,
   "measure": "lifetime cited_by_count / works_count",
   "min_works": 20,
   "placeholder_min_citations": 100,

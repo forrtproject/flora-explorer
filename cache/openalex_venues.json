@@ -14,157 +14,16 @@
     "id": "https://openalex.org/S176508836",
     "display_name": "Developmental Cognitive Neuroscience"
   },
-  "g3 genesgenomesgenetics": {
-    "id": null
-  },
-  "games and economic behavior": {
-    "id": "https://openalex.org/S94044085",
-    "display_name": "Games and Economic Behavior"
-  },
-  "gaming law review and economics": {
-    "id": "https://openalex.org/S127778378",
-    "display_name": "Gaming Law Review and Economics"
-  },
-  "gastroenterology": {
-    "id": "https://openalex.org/S143352558",
-    "display_name": "Gastroenterology"
-  },
-  "geburtshilfe und frauenheilkunde": {
-    "id": "https://openalex.org/S146294059",
-    "display_name": "Geburtshilfe und Frauenheilkunde"
-  },
   "generative adversarial networks for image-to-image translation": {
     "id": null
-  },
-  "genes, brain and behavior": {
-    "id": null
-  },
-  "genome research": {
-    "id": "https://openalex.org/S43092948",
-    "display_name": "Genome Research"
-  },
-  "gut": {
-    "id": "https://openalex.org/S3251770",
-    "display_name": "Gut"
-  },
-  "harvard kennedy school misinformation review": {
-    "id": "https://openalex.org/S5407028046",
-    "display_name": "Harvard Kennedy School Misinformation Review"
-  },
-  "health affairs": {
-    "id": "https://openalex.org/S4210185023",
-    "display_name": "Health Affairs"
-  },
-  "health education journal": {
-    "id": "https://openalex.org/S96613078",
-    "display_name": "Health Education Journal"
-  },
-  "health education research": {
-    "id": "https://openalex.org/S81330422",
-    "display_name": "Health Education Research"
-  },
-  "health expectations": {
-    "id": "https://openalex.org/S134406477",
-    "display_name": "Health Expectations"
-  },
-  "health psychology": {
-    "id": "https://openalex.org/S34137071",
-    "display_name": "Health Psychology"
-  },
-  "hearing research": {
-    "id": "https://openalex.org/S82774605",
-    "display_name": "Hearing Research"
-  },
-  "hippocampus": {
-    "id": "https://openalex.org/S55111660",
-    "display_name": "Hippocampus"
-  },
-  "human brain mapping": {
-    "id": "https://openalex.org/S121666818",
-    "display_name": "Human Brain Mapping"
-  },
-  "human genetics": {
-    "id": "https://openalex.org/S199832308",
-    "display_name": "Human Genetics"
-  },
-  "human molecular genetics": {
-    "id": "https://openalex.org/S166515463",
-    "display_name": "Human Molecular Genetics"
-  },
-  "human nature": {
-    "id": "https://openalex.org/S67524285",
-    "display_name": "Human Nature"
-  },
-  "human resource management": {
-    "id": "https://openalex.org/S134094273",
-    "display_name": "Human Resource Management"
-  },
-  "human-animal interaction bulletin": {
-    "id": "https://openalex.org/S4387283968",
-    "display_name": "Human-animal interaction bulletin"
   },
   "icpsr data holdings": {
     "id": "https://openalex.org/S4363604084",
     "display_name": "ICPSR Data Holdings"
   },
-  "ieee transactions on software engineering": {
-    "id": "https://openalex.org/S8351582",
-    "display_name": "IEEE Transactions on Software Engineering"
-  },
-  "ieee transactions on visualization and computer graphics": {
-    "id": "https://openalex.org/S84775595",
-    "display_name": "IEEE Transactions on Visualization and Computer Graphics"
-  },
-  "ipn - leibniz-institut f\u00fcr die p\u00e4dagogik der naturwissenschaften und mathematik : kiel": {
-    "id": null
-  },
-  "ibis": {
-    "id": "https://openalex.org/S4147745",
-    "display_name": "Ibis"
-  },
-  "implementation science": {
-    "id": "https://openalex.org/S76880069",
-    "display_name": "Implementation Science"
-  },
-  "infant mental health journal": {
-    "id": "https://openalex.org/S4210187777",
-    "display_name": "Infant Mental Health Journal"
-  },
-  "inflammatory bowel diseases": {
-    "id": "https://openalex.org/S45123234",
-    "display_name": "Inflammatory Bowel Diseases"
-  },
-  "information & management": {
-    "id": "https://openalex.org/S38883057",
-    "display_name": "Information & Management"
-  },
   "injury prevention": {
     "id": "https://openalex.org/S81674035",
     "display_name": "Injury Prevention"
-  },
-  "instructional science": {
-    "id": "https://openalex.org/S143778727",
-    "display_name": "Instructional Science"
-  },
-  "intellectual and developmental disabilities": {
-    "id": "https://openalex.org/S38824448",
-    "display_name": "Intellectual and developmental disabilities"
-  },
-  "international journal for the scholarship of teaching and learning": {
-    "id": "https://openalex.org/S4210214315",
-    "display_name": "International Journal for the Scholarship of Teaching and Learning"
-  },
-  "international journal of behavioral development": {
-    "id": "https://openalex.org/S51102485",
-    "display_name": "International Journal of Behavioral Development"
-  },
-  "international journal of bilingualism": {
-    "id": "https://openalex.org/S71689608",
-    "display_name": "International Journal of Bilingualism"
-  },
-  "international journal of educational technology in higher education": {
-    "id": "https://openalex.org/S4210201537",
-    "display_name": "International Journal of Educational Technology in Higher Education"
   },
   "international journal of electronic commerce": {
     "id": "https://openalex.org/S18436875",
@@ -1909,10 +1768,6 @@
     "id": "https://openalex.org/S147547362",
     "display_name": "Socio-Economic Review"
   },
-  "global environmental change": {
-    "id": "https://openalex.org/S130750583",
-    "display_name": "Global Environmental Change"
-  },
   "journal of reading behavior": {
     "id": "https://openalex.org/S4210181866",
     "display_name": "Journal of Reading Behavior"
@@ -1948,10 +1803,6 @@
   "health economics": {
     "id": "https://openalex.org/S145200904",
     "display_name": "Health Economics"
-  },
-  "iral - international review of applied linguistics in language teaching": {
-    "id": "https://openalex.org/S2764731898",
-    "display_name": "IRAL - International Review of Applied Linguistics in Language Teaching"
   },
   "international economic review": {
     "id": "https://openalex.org/S179979277",
@@ -2056,14 +1907,6 @@
     "id": "https://openalex.org/S180061323",
     "display_name": "The Review of Economics and Statistics"
   },
-  "human communication research": {
-    "id": "https://openalex.org/S195553305",
-    "display_name": "Human Communication Research"
-  },
-  "information systems research": {
-    "id": "https://openalex.org/S202812398",
-    "display_name": "Information Systems Research"
-  },
   "international journal of psychology": {
     "id": "https://openalex.org/S53056752",
     "display_name": "International Journal of Psychology"
@@ -2157,17 +2000,9 @@
     "id": "https://openalex.org/S4210184910",
     "display_name": "The Pacific Sociological Review"
   },
-  "group processes & intergroup relations": {
-    "id": "https://openalex.org/S81071032",
-    "display_name": "Group Processes & Intergroup Relations"
-  },
   "journal of speech and hearing disorders": {
     "id": "https://openalex.org/S2755213894",
     "display_name": "Journal of Speech and Hearing Disorders"
-  },
-  "international journal of clinical and experimental hypnosis": {
-    "id": "https://openalex.org/S148639273",
-    "display_name": "International Journal of Clinical and Experimental Hypnosis"
   },
   "the journal of mathematical behavior": {
     "id": "https://openalex.org/S161209770",
@@ -2257,12 +2092,6 @@
     "display_name": "The Journal of Pediatrics"
   },
   "economic systems": {
-    "id": null
-  },
-  "gesellschaft f\u00fcr informatik e.v.": {
-    "id": null
-  },
-  "intelligence": {
     "id": null
   },
   "international finance discussion papers": {
@@ -2365,10 +2194,6 @@
   "arxiv": {
     "id": null
   },
-  "human resource development quarterly": {
-    "id": "https://openalex.org/S191693275",
-    "display_name": "Human Resource Development Quarterly"
-  },
   "journal of experimental psychopathology": {
     "id": "https://openalex.org/S2764689155",
     "display_name": "Journal of Experimental Psychopathology"
@@ -2405,10 +2230,6 @@
     "id": "https://openalex.org/S119722071",
     "display_name": "Annals of Internal Medicine"
   },
-  "human factors: the journal of the human factors and ergonomics society": {
-    "id": "https://openalex.org/S83386566",
-    "display_name": "Human Factors The Journal of the Human Factors and Ergonomics Society"
-  },
   "international journal of forecasting": {
     "id": "https://openalex.org/S39841227",
     "display_name": "International Journal of Forecasting"
@@ -2442,22 +2263,6 @@
   "pediatric exercise science": {
     "id": "https://openalex.org/S83692137",
     "display_name": "Pediatric Exercise Science"
-  },
-  "genomics & informatics": {
-    "id": "https://openalex.org/S2764452186",
-    "display_name": "Genomics & Informatics"
-  },
-  "harvard university press ebooks": {
-    "id": "https://openalex.org/S4306463363",
-    "display_name": "Harvard University Press eBooks"
-  },
-  "headache: the journal of head and face pain": {
-    "id": "https://openalex.org/S96331937",
-    "display_name": "Headache The Journal of Head and Face Pain"
-  },
-  "homeopathy": {
-    "id": "https://openalex.org/S4310451",
-    "display_name": "Homeopathy"
   },
   "interspeech 2005": {
     "id": null
@@ -3983,5 +3788,290 @@
     "id": "https://openalex.org/S9692511",
     "display_name": "Frontiers in Psychology",
     "checked": "2026-12-07"
+  },
+  "abacus": {
+    "id": "https://openalex.org/S161221442",
+    "display_name": "Abacus",
+    "checked": "2026-12-14"
+  },
+  "american journal of physical anthropology": {
+    "id": "https://openalex.org/S126146781",
+    "display_name": "American Journal of Physical Anthropology",
+    "checked": "2026-12-14"
+  },
+  "animal behaviour": {
+    "id": "https://openalex.org/S157690423",
+    "display_name": "Animal Behaviour",
+    "checked": "2026-12-14"
+  },
+  "chest": {
+    "id": null,
+    "checked": "2026-12-14"
+  },
+  "college of william and mary - arts & sciences": {
+    "id": null,
+    "checked": "2026-12-14"
+  },
+  "evolutionary ecology": {
+    "id": "https://openalex.org/S172494440",
+    "display_name": "Evolutionary Ecology",
+    "checked": "2026-12-14"
+  },
+  "genes & immunity": {
+    "id": "https://openalex.org/S151760177",
+    "display_name": "Genes and Immunity",
+    "checked": "2026-12-14"
+  },
+  "psychiatric genetics": {
+    "id": "https://openalex.org/S41645954",
+    "display_name": "Psychiatric Genetics",
+    "checked": "2026-12-14"
+  },
+  "g3 genesgenomesgenetics": {
+    "id": null,
+    "checked": "2026-12-14"
+  },
+  "games and economic behavior": {
+    "id": "https://openalex.org/S94044085",
+    "display_name": "Games and Economic Behavior",
+    "checked": "2026-12-14"
+  },
+  "gaming law review and economics": {
+    "id": "https://openalex.org/S127778378",
+    "display_name": "Gaming Law Review and Economics",
+    "checked": "2026-12-14"
+  },
+  "gastroenterology": {
+    "id": "https://openalex.org/S143352558",
+    "display_name": "Gastroenterology",
+    "checked": "2026-12-14"
+  },
+  "geburtshilfe und frauenheilkunde": {
+    "id": "https://openalex.org/S146294059",
+    "display_name": "Geburtshilfe und Frauenheilkunde",
+    "checked": "2026-12-14"
+  },
+  "genes, brain and behavior": {
+    "id": "https://openalex.org/S134433296",
+    "display_name": "Genes Brain & Behavior",
+    "checked": "2026-12-14"
+  },
+  "genome research": {
+    "id": "https://openalex.org/S43092948",
+    "display_name": "Genome Research",
+    "checked": "2026-12-14"
+  },
+  "genomics & informatics": {
+    "id": "https://openalex.org/S2764452186",
+    "display_name": "Genomics & Informatics",
+    "checked": "2026-12-14"
+  },
+  "gesellschaft f\u00fcr informatik e.v.": {
+    "id": null,
+    "checked": "2026-12-14"
+  },
+  "global environmental change": {
+    "id": "https://openalex.org/S130750583",
+    "display_name": "Global Environmental Change",
+    "checked": "2026-12-14"
+  },
+  "group processes & intergroup relations": {
+    "id": "https://openalex.org/S81071032",
+    "display_name": "Group Processes & Intergroup Relations",
+    "checked": "2026-12-14"
+  },
+  "gut": {
+    "id": "https://openalex.org/S3251770",
+    "display_name": "Gut",
+    "checked": "2026-12-14"
+  },
+  "harvard kennedy school misinformation review": {
+    "id": "https://openalex.org/S5407028046",
+    "display_name": "Harvard Kennedy School Misinformation Review",
+    "checked": "2026-12-14"
+  },
+  "harvard university press ebooks": {
+    "id": "https://openalex.org/S4306463363",
+    "display_name": "Harvard University Press eBooks",
+    "checked": "2026-12-14"
+  },
+  "headache: the journal of head and face pain": {
+    "id": "https://openalex.org/S96331937",
+    "display_name": "Headache The Journal of Head and Face Pain",
+    "checked": "2026-12-14"
+  },
+  "health affairs": {
+    "id": "https://openalex.org/S4210185023",
+    "display_name": "Health Affairs",
+    "checked": "2026-12-14"
+  },
+  "health education journal": {
+    "id": "https://openalex.org/S96613078",
+    "display_name": "Health Education Journal",
+    "checked": "2026-12-14"
+  },
+  "health education research": {
+    "id": "https://openalex.org/S81330422",
+    "display_name": "Health Education Research",
+    "checked": "2026-12-14"
+  },
+  "health expectations": {
+    "id": "https://openalex.org/S134406477",
+    "display_name": "Health Expectations",
+    "checked": "2026-12-14"
+  },
+  "health psychology": {
+    "id": "https://openalex.org/S34137071",
+    "display_name": "Health Psychology",
+    "checked": "2026-12-14"
+  },
+  "hearing research": {
+    "id": "https://openalex.org/S82774605",
+    "display_name": "Hearing Research",
+    "checked": "2026-12-14"
+  },
+  "hippocampus": {
+    "id": "https://openalex.org/S55111660",
+    "display_name": "Hippocampus",
+    "checked": "2026-12-14"
+  },
+  "homeopathy": {
+    "id": "https://openalex.org/S4310451",
+    "display_name": "Homeopathy",
+    "checked": "2026-12-14"
+  },
+  "human brain mapping": {
+    "id": "https://openalex.org/S121666818",
+    "display_name": "Human Brain Mapping",
+    "checked": "2026-12-14"
+  },
+  "human communication research": {
+    "id": "https://openalex.org/S195553305",
+    "display_name": "Human Communication Research",
+    "checked": "2026-12-14"
+  },
+  "human factors: the journal of the human factors and ergonomics society": {
+    "id": "https://openalex.org/S83386566",
+    "display_name": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+    "checked": "2026-12-14"
+  },
+  "human genetics": {
+    "id": "https://openalex.org/S199832308",
+    "display_name": "Human Genetics",
+    "checked": "2026-12-14"
+  },
+  "human molecular genetics": {
+    "id": "https://openalex.org/S166515463",
+    "display_name": "Human Molecular Genetics",
+    "checked": "2026-12-14"
+  },
+  "human nature": {
+    "id": "https://openalex.org/S67524285",
+    "display_name": "Human Nature",
+    "checked": "2026-12-14"
+  },
+  "human resource development quarterly": {
+    "id": "https://openalex.org/S191693275",
+    "display_name": "Human Resource Development Quarterly",
+    "checked": "2026-12-14"
+  },
+  "human resource management": {
+    "id": "https://openalex.org/S134094273",
+    "display_name": "Human Resource Management",
+    "checked": "2026-12-14"
+  },
+  "human-animal interaction bulletin": {
+    "id": "https://openalex.org/S4387283968",
+    "display_name": "Human-animal interaction bulletin",
+    "checked": "2026-12-14"
+  },
+  "ieee transactions on software engineering": {
+    "id": "https://openalex.org/S8351582",
+    "display_name": "IEEE Transactions on Software Engineering",
+    "checked": "2026-12-14"
+  },
+  "ieee transactions on visualization and computer graphics": {
+    "id": "https://openalex.org/S84775595",
+    "display_name": "IEEE Transactions on Visualization and Computer Graphics",
+    "checked": "2026-12-14"
+  },
+  "ipn - leibniz-institut f\u00fcr die p\u00e4dagogik der naturwissenschaften und mathematik : kiel": {
+    "id": null,
+    "checked": "2026-12-14"
+  },
+  "iral - international review of applied linguistics in language teaching": {
+    "id": "https://openalex.org/S2764731898",
+    "display_name": "IRAL - International Review of Applied Linguistics in Language Teaching",
+    "checked": "2026-12-14"
+  },
+  "ibis": {
+    "id": "https://openalex.org/S4147745",
+    "display_name": "Ibis",
+    "checked": "2026-12-14"
+  },
+  "implementation science": {
+    "id": "https://openalex.org/S76880069",
+    "display_name": "Implementation Science",
+    "checked": "2026-12-14"
+  },
+  "infant mental health journal": {
+    "id": "https://openalex.org/S4210187777",
+    "display_name": "Infant Mental Health Journal",
+    "checked": "2026-12-14"
+  },
+  "inflammatory bowel diseases": {
+    "id": "https://openalex.org/S45123234",
+    "display_name": "Inflammatory Bowel Diseases",
+    "checked": "2026-12-14"
+  },
+  "information & management": {
+    "id": "https://openalex.org/S38883057",
+    "display_name": "Information & Management",
+    "checked": "2026-12-14"
+  },
+  "information systems research": {
+    "id": "https://openalex.org/S202812398",
+    "display_name": "Information Systems Research",
+    "checked": "2026-12-14"
+  },
+  "instructional science": {
+    "id": "https://openalex.org/S143778727",
+    "display_name": "Instructional Science",
+    "checked": "2026-12-14"
+  },
+  "intellectual and developmental disabilities": {
+    "id": "https://openalex.org/S38824448",
+    "display_name": "Intellectual and developmental disabilities",
+    "checked": "2026-12-14"
+  },
+  "intelligence": {
+    "id": "https://openalex.org/S3225087",
+    "display_name": "Intelligence",
+    "checked": "2026-12-14"
+  },
+  "international journal for the scholarship of teaching and learning": {
+    "id": "https://openalex.org/S4210214315",
+    "display_name": "International Journal for the Scholarship of Teaching and Learning",
+    "checked": "2026-12-14"
+  },
+  "international journal of behavioral development": {
+    "id": "https://openalex.org/S51102485",
+    "display_name": "International Journal of Behavioral Development",
+    "checked": "2026-12-14"
+  },
+  "international journal of bilingualism": {
+    "id": "https://openalex.org/S71689608",
+    "display_name": "International Journal of Bilingualism",
+    "checked": "2026-12-14"
+  },
+  "international journal of clinical and experimental hypnosis": {
+    "id": "https://openalex.org/S148639273",
+    "display_name": "International Journal of Clinical and Experimental Hypnosis",
+    "checked": "2026-12-14"
+  },
+  "international journal of educational technology in higher education": {
+    "id": "https://openalex.org/S4210201537",
+    "display_name": "International Journal of Educational Technology in Higher Education",
+    "checked": "2026-12-14"
   }
 }
