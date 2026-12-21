@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-14T13:06:17Z",
+  "last_updated": "2026-12-21T13:04:33Z",
   "n_total": {
-    "replication": 2856,
+    "replication": 2904,
     "reproduction-numerical": 223,
     "reproduction-robustness": 88
   },
