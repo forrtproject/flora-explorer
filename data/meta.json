@@ -1,66 +1,23 @@
 {
-  "last_updated": "2026-12-14T04:28:25.907919+00:00",
-  "n_originals": 2519,
-  "n_originals_eligible": 2525,
-  "n_replications": 2727,
+  "last_updated": "2026-12-21T04:09:58.504804+00:00",
+  "n_originals": 2564,
+  "n_originals_eligible": 2564,
+  "n_replications": 2773,
   "outcome_counts": {
-    "failed": 1071,
-    "successful": 1021,
-    "mixed": 635
+    "failed": 1104,
+    "successful": 1030,
+    "mixed": 639
   },
   "pub_status_counts": {
-    "individual": 2262,
+    "individual": 2308,
     "large_project": 465
   },
-  "partial_run": true,
-  "excluded_originals": [
-    {
-      "doi": "10.1002/smj.4250100107",
-      "reason": "own_fetch_failed",
-      "title": "Strategic management of small firms in hostile and benign environments",
-      "author": "Covin, J. G.; Slevin, D. P.",
-      "year": 1989
-    },
-    {
-      "doi": "10.1016/0010-0285(73)90033-9",
-      "reason": "own_fetch_failed",
-      "title": "Availability: A heuristic for judging frequency and probability",
-      "author": "Tversky, A.; Kahneman, D.",
-      "year": 1973
-    },
-    {
-      "doi": "10.1016/s1386-4181(01)00024-6",
-      "reason": "own_fetch_failed",
-      "title": "Illiquidity and stock returns: cross-section and time-series effects",
-      "author": "Amihud, Y.",
-      "year": 2002
-    },
-    {
-      "doi": "10.1037/0003-066x.60.5.410",
-      "reason": "own_fetch_failed",
-      "title": "Positive Psychology Progress: Empirical Validation of Interventions.",
-      "author": "Seligman, M. E. P.; Steen, T. A.; Park, N.; Peterson, C.",
-      "year": 2005
-    },
-    {
-      "doi": "10.1037/h0054651",
-      "reason": "own_fetch_failed",
-      "title": "Studies of interference in serial verbal reactions.",
-      "author": "Stroop, J. R.",
-      "year": 1935
-    },
-    {
-      "doi": "10.1073/pnas.0905267106",
-      "reason": "own_fetch_failed",
-      "title": "Correspondence of the brain's functional architecture during activation and rest",
-      "author": "Smith, S. M.; Fox, P. T.; Miller, K. L.; Glahn, D. C.; Fox, P. M.; Mackay, C. E., \u2026 (+5)",
-      "year": 2009
-    }
-  ],
-  "n_pairs_excluded": 7,
+  "partial_run": false,
+  "excluded_originals": [],
+  "n_pairs_excluded": 0,
   "rep_fetch_failed_attempts": 0,
   "n_fetch_error_dois": 0,
   "fetch_error_dois": [],
   "originals_errored": 0,
-  "originals_skipped": 6
+  "originals_skipped": 0
 }
