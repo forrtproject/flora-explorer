@@ -25,176 +25,12 @@
     "id": "https://openalex.org/S81674035",
     "display_name": "Injury Prevention"
   },
-  "international journal of electronic commerce": {
-    "id": "https://openalex.org/S18436875",
-    "display_name": "International Journal of Electronic Commerce"
-  },
   "international journal of environment and waste management": {
     "id": "https://openalex.org/S84339314",
     "display_name": "International Journal of Environment and Waste Management"
   },
-  "international journal of epidemiology": {
-    "id": "https://openalex.org/S13389975",
-    "display_name": "International Journal of Epidemiology"
-  },
-  "international journal of geriatric psychiatry": {
-    "id": "https://openalex.org/S77085303",
-    "display_name": "International Journal of Geriatric Psychiatry"
-  },
-  "international journal of group psychotherapy": {
-    "id": "https://openalex.org/S186249623",
-    "display_name": "International Journal of Group Psychotherapy"
-  },
-  "international journal of gynecology & obstetrics": {
-    "id": "https://openalex.org/S4210216427",
-    "display_name": "International Journal of Gynecology & Obstetrics"
-  },
-  "international journal of human-computer interaction": {
-    "id": "https://openalex.org/S165559636",
-    "display_name": "International Journal of Human-Computer Interaction"
-  },
-  "international journal of information management": {
-    "id": "https://openalex.org/S189354248",
-    "display_name": "International Journal of Information Management"
-  },
-  "international journal of innovation management": {
-    "id": "https://openalex.org/S181388337",
-    "display_name": "International Journal of Innovation Management"
-  },
-  "international journal of police science & management": {
-    "id": "https://openalex.org/S162188394",
-    "display_name": "International Journal of Police Science & Management"
-  },
-  "international journal of public sector management": {
-    "id": "https://openalex.org/S90998793",
-    "display_name": "International Journal of Public Sector Management"
-  },
-  "international journal of research in marketing": {
-    "id": "https://openalex.org/S11810700",
-    "display_name": "International Journal of Research in Marketing"
-  },
-  "international journal of social robotics": {
-    "id": "https://openalex.org/S168738021",
-    "display_name": "International Journal of Social Robotics"
-  },
-  "international journal of sports physiology and performance": {
-    "id": "https://openalex.org/S2502187214",
-    "display_name": "International Journal of Sports Physiology and Performance"
-  },
-  "international social work": {
-    "id": "https://openalex.org/S163221538",
-    "display_name": "International Social Work"
-  },
-  "international studies of management & organization": {
-    "id": "https://openalex.org/S55766468",
-    "display_name": "International Studies of Management and Organization"
-  },
   "investigative opthalmology & visual science": {
     "id": null
-  },
-  "jama": {
-    "id": "https://openalex.org/S172573765",
-    "display_name": "JAMA"
-  },
-  "jama network open": {
-    "id": "https://openalex.org/S4210217848",
-    "display_name": "JAMA Network Open"
-  },
-  "jama psychiatry": {
-    "id": "https://openalex.org/S2495708506",
-    "display_name": "JAMA Psychiatry"
-  },
-  "jmir mental health": {
-    "id": "https://openalex.org/S2764449704",
-    "display_name": "JMIR Mental Health"
-  },
-  "jmir public health and surveillance": {
-    "id": "https://openalex.org/S2764507669",
-    "display_name": "JMIR Public Health and Surveillance"
-  },
-  "jmir research protocols": {
-    "id": "https://openalex.org/S2739058702",
-    "display_name": "JMIR Research Protocols"
-  },
-  "japanese psychological research": {
-    "id": "https://openalex.org/S88884646",
-    "display_name": "Japanese Psychological Research"
-  },
-  "journal for the scientific study of religion": {
-    "id": "https://openalex.org/S207420867",
-    "display_name": "Journal for the Scientific Study of Religion"
-  },
-  "journal of abnormal psychology": {
-    "id": "https://openalex.org/S121947241",
-    "display_name": "Journal of Abnormal Psychology"
-  },
-  "journal of adolescence": {
-    "id": "https://openalex.org/S179289126",
-    "display_name": "Journal of Adolescence"
-  },
-  "journal of advanced nursing": {
-    "id": "https://openalex.org/S137832324",
-    "display_name": "Journal of Advanced Nursing"
-  },
-  "journal of advertising": {
-    "id": "https://openalex.org/S103311983",
-    "display_name": "Journal of Advertising"
-  },
-  "journal of advertising research": {
-    "id": "https://openalex.org/S61992289",
-    "display_name": "Journal of Advertising Research"
-  },
-  "journal of affective disorders": {
-    "id": "https://openalex.org/S113871862",
-    "display_name": "Journal of Affective Disorders"
-  },
-  "journal of anxiety disorders": {
-    "id": "https://openalex.org/S110204754",
-    "display_name": "Journal of Anxiety Disorders"
-  },
-  "journal of applied behavior analysis": {
-    "id": "https://openalex.org/S125122479",
-    "display_name": "Journal of Applied Behavior Analysis"
-  },
-  "journal of applied econometrics": {
-    "id": "https://openalex.org/S85739584",
-    "display_name": "Journal of Applied Econometrics"
-  },
-  "journal of applied physiology": {
-    "id": "https://openalex.org/S140889577",
-    "display_name": "Journal of Applied Physiology"
-  },
-  "journal of applied psychology": {
-    "id": "https://openalex.org/S166002381",
-    "display_name": "Journal of Applied Psychology"
-  },
-  "journal of applied research in memory and cognition": {
-    "id": "https://openalex.org/S2764634622",
-    "display_name": "Journal of Applied Research in Memory and Cognition"
-  },
-  "journal of applied social psychology": {
-    "id": "https://openalex.org/S161350934",
-    "display_name": "Journal of Applied Social Psychology"
-  },
-  "journal of autism and developmental disorders": {
-    "id": "https://openalex.org/S181451930",
-    "display_name": "Journal of Autism and Developmental Disorders"
-  },
-  "journal of behavior therapy and experimental psychiatry": {
-    "id": "https://openalex.org/S117021518",
-    "display_name": "Journal of Behavior Therapy and Experimental Psychiatry"
-  },
-  "journal of behavioral decision making": {
-    "id": "https://openalex.org/S117214846",
-    "display_name": "Journal of Behavioral Decision Making"
-  },
-  "journal of behavioral education": {
-    "id": "https://openalex.org/S90932718",
-    "display_name": "Journal of Behavioral Education"
-  },
-  "journal of bone and mineral research": {
-    "id": "https://openalex.org/S128199769",
-    "display_name": "Journal of Bone and Mineral Research"
   },
   "journal of broadcasting & electronic media": {
     "id": "https://openalex.org/S143982487",
@@ -1760,10 +1596,6 @@
   "translational issues in psychological science": {
     "id": null
   },
-  "journal for research in mathematics education": {
-    "id": "https://openalex.org/S79038290",
-    "display_name": "Journal for Research in Mathematics Education"
-  },
   "socio-economic review": {
     "id": "https://openalex.org/S147547362",
     "display_name": "Socio-Economic Review"
@@ -1807,10 +1639,6 @@
   "international economic review": {
     "id": "https://openalex.org/S179979277",
     "display_name": "International Economic Review"
-  },
-  "journal of accounting and economics": {
-    "id": "https://openalex.org/S62142384",
-    "display_name": "Journal of Accounting and Economics"
   },
   "journal of african economies": {
     "id": "https://openalex.org/S36588791",
@@ -1907,10 +1735,6 @@
     "id": "https://openalex.org/S180061323",
     "display_name": "The Review of Economics and Statistics"
   },
-  "international journal of psychology": {
-    "id": "https://openalex.org/S53056752",
-    "display_name": "International Journal of Psychology"
-  },
   "journal of vision": {
     "id": "https://openalex.org/S137468011",
     "display_name": "Journal of Vision"
@@ -1967,10 +1791,6 @@
   "sociological science": {
     "id": "https://openalex.org/S2739021930",
     "display_name": "Sociological Science"
-  },
-  "jci insight": {
-    "id": "https://openalex.org/S2764964142",
-    "display_name": "JCI Insight"
   },
   "journal of evolutionary psychology": {
     "id": "https://openalex.org/S4210189590",
@@ -2097,9 +1917,6 @@
   "international finance discussion papers": {
     "id": null
   },
-  "journal of alzheimers disease": {
-    "id": null
-  },
   "journal of cognition": {
     "id": null
   },
@@ -2206,10 +2023,6 @@
     "id": "https://openalex.org/S9652748",
     "display_name": "International Journal for the Psychology of Religion"
   },
-  "journal of behavioral addictions": {
-    "id": "https://openalex.org/S2764456207",
-    "display_name": "Journal of Behavioral Addictions"
-  },
   "journal of systems and software": {
     "id": "https://openalex.org/S37879656",
     "display_name": "Journal of Systems and Software"
@@ -2229,10 +2042,6 @@
   "annals of internal medicine": {
     "id": "https://openalex.org/S119722071",
     "display_name": "Annals of Internal Medicine"
-  },
-  "international journal of forecasting": {
-    "id": "https://openalex.org/S39841227",
-    "display_name": "International Journal of Forecasting"
   },
   "journal of clinical nursing": {
     "id": "https://openalex.org/S180106345",
@@ -2263,9 +2072,6 @@
   "pediatric exercise science": {
     "id": "https://openalex.org/S83692137",
     "display_name": "Pediatric Exercise Science"
-  },
-  "interspeech 2005": {
-    "id": null
   },
   "journal of cross-cultural psychology": {
     "id": "https://openalex.org/S23753256",
@@ -2325,10 +2131,6 @@
   "medrxiv": {
     "id": "https://openalex.org/S3005729997",
     "display_name": "medRxiv"
-  },
-  "journal of biological chemistry": {
-    "id": "https://openalex.org/S140251998",
-    "display_name": "Journal of Biological Chemistry"
   },
   "linguistic variation: models and methods": {
     "id": null
@@ -4073,5 +3875,312 @@
     "id": "https://openalex.org/S4210201537",
     "display_name": "International Journal of Educational Technology in Higher Education",
     "checked": "2026-12-14"
+  },
+  "addiction biology": {
+    "id": "https://openalex.org/S118332200",
+    "display_name": "Addiction Biology",
+    "checked": "2026-12-21"
+  },
+  "american politics quarterly": {
+    "id": null,
+    "checked": "2026-12-21"
+  },
+  "arteriosclerosis, thrombosis, and vascular biology": {
+    "id": "https://openalex.org/S3485792",
+    "display_name": "Arteriosclerosis, Thrombosis, and Vascular Biology",
+    "checked": "2026-12-21"
+  },
+  "collabra: psychology": {
+    "id": "https://openalex.org/S4210175756",
+    "display_name": "Collabra: Psychology",
+    "checked": "2026-12-21"
+  },
+  "european child & adolescent psychiatry": {
+    "id": "https://openalex.org/S159275680",
+    "display_name": "European Child & Adolescent Psychiatry",
+    "checked": "2026-12-21"
+  },
+  "fertility and sterility": {
+    "id": "https://openalex.org/S45445671",
+    "display_name": "Fertility and Sterility",
+    "checked": "2026-12-21"
+  },
+  "human mutation": {
+    "id": "https://openalex.org/S98809561",
+    "display_name": "Human Mutation",
+    "checked": "2026-12-21"
+  },
+  "human reproduction": {
+    "id": "https://openalex.org/S127900037",
+    "display_name": "Human Reproduction",
+    "checked": "2026-12-21"
+  },
+  "information systems journal": {
+    "id": "https://openalex.org/S92260147",
+    "display_name": "Information Systems Journal",
+    "checked": "2026-12-21"
+  },
+  "international journal of mental health": {
+    "id": "https://openalex.org/S202175431",
+    "display_name": "International Journal of Mental Health",
+    "checked": "2026-12-21"
+  },
+  "journal of individual differences": {
+    "id": "https://openalex.org/S179870829",
+    "display_name": "Journal of Individual Differences",
+    "checked": "2026-12-21"
+  },
+  "language": {
+    "id": "https://openalex.org/S176347361",
+    "display_name": "Language",
+    "checked": "2026-12-21"
+  },
+  "international journal of electronic commerce": {
+    "id": "https://openalex.org/S18436875",
+    "display_name": "International Journal of Electronic Commerce",
+    "checked": "2026-12-21"
+  },
+  "international journal of epidemiology": {
+    "id": "https://openalex.org/S13389975",
+    "display_name": "International Journal of Epidemiology",
+    "checked": "2026-12-21"
+  },
+  "international journal of forecasting": {
+    "id": "https://openalex.org/S39841227",
+    "display_name": "International Journal of Forecasting",
+    "checked": "2026-12-21"
+  },
+  "international journal of geriatric psychiatry": {
+    "id": "https://openalex.org/S77085303",
+    "display_name": "International Journal of Geriatric Psychiatry",
+    "checked": "2026-12-21"
+  },
+  "international journal of group psychotherapy": {
+    "id": "https://openalex.org/S186249623",
+    "display_name": "International Journal of Group Psychotherapy",
+    "checked": "2026-12-21"
+  },
+  "international journal of gynecology & obstetrics": {
+    "id": "https://openalex.org/S4210216427",
+    "display_name": "International Journal of Gynecology & Obstetrics",
+    "checked": "2026-12-21"
+  },
+  "international journal of human-computer interaction": {
+    "id": "https://openalex.org/S165559636",
+    "display_name": "International Journal of Human-Computer Interaction",
+    "checked": "2026-12-21"
+  },
+  "international journal of information management": {
+    "id": "https://openalex.org/S189354248",
+    "display_name": "International Journal of Information Management",
+    "checked": "2026-12-21"
+  },
+  "international journal of innovation management": {
+    "id": "https://openalex.org/S181388337",
+    "display_name": "International Journal of Innovation Management",
+    "checked": "2026-12-21"
+  },
+  "international journal of police science & management": {
+    "id": "https://openalex.org/S162188394",
+    "display_name": "International Journal of Police Science & Management",
+    "checked": "2026-12-21"
+  },
+  "international journal of psychology": {
+    "id": "https://openalex.org/S53056752",
+    "display_name": "International Journal of Psychology",
+    "checked": "2026-12-21"
+  },
+  "international journal of public sector management": {
+    "id": "https://openalex.org/S90998793",
+    "display_name": "International Journal of Public Sector Management",
+    "checked": "2026-12-21"
+  },
+  "international journal of research in marketing": {
+    "id": "https://openalex.org/S11810700",
+    "display_name": "International Journal of Research in Marketing",
+    "checked": "2026-12-21"
+  },
+  "international journal of social robotics": {
+    "id": "https://openalex.org/S168738021",
+    "display_name": "International Journal of Social Robotics",
+    "checked": "2026-12-21"
+  },
+  "international journal of sports physiology and performance": {
+    "id": "https://openalex.org/S2502187214",
+    "display_name": "International Journal of Sports Physiology and Performance",
+    "checked": "2026-12-21"
+  },
+  "international social work": {
+    "id": "https://openalex.org/S163221538",
+    "display_name": "International Social Work",
+    "checked": "2026-12-21"
+  },
+  "international studies of management & organization": {
+    "id": "https://openalex.org/S55766468",
+    "display_name": "International Studies of Management and Organization",
+    "checked": "2026-12-21"
+  },
+  "interspeech 2005": {
+    "id": null,
+    "checked": "2026-12-21"
+  },
+  "jama": {
+    "id": "https://openalex.org/S172573765",
+    "display_name": "JAMA",
+    "checked": "2026-12-21"
+  },
+  "jama network open": {
+    "id": "https://openalex.org/S4210217848",
+    "display_name": "JAMA Network Open",
+    "checked": "2026-12-21"
+  },
+  "jama psychiatry": {
+    "id": "https://openalex.org/S2495708506",
+    "display_name": "JAMA Psychiatry",
+    "checked": "2026-12-21"
+  },
+  "jci insight": {
+    "id": "https://openalex.org/S2764964142",
+    "display_name": "JCI Insight",
+    "checked": "2026-12-21"
+  },
+  "jmir mental health": {
+    "id": "https://openalex.org/S2764449704",
+    "display_name": "JMIR Mental Health",
+    "checked": "2026-12-21"
+  },
+  "jmir public health and surveillance": {
+    "id": "https://openalex.org/S2764507669",
+    "display_name": "JMIR Public Health and Surveillance",
+    "checked": "2026-12-21"
+  },
+  "jmir research protocols": {
+    "id": "https://openalex.org/S2739058702",
+    "display_name": "JMIR Research Protocols",
+    "checked": "2026-12-21"
+  },
+  "japanese psychological research": {
+    "id": "https://openalex.org/S88884646",
+    "display_name": "Japanese Psychological Research",
+    "checked": "2026-12-21"
+  },
+  "journal for research in mathematics education": {
+    "id": "https://openalex.org/S79038290",
+    "display_name": "Journal for Research in Mathematics Education",
+    "checked": "2026-12-21"
+  },
+  "journal for the scientific study of religion": {
+    "id": "https://openalex.org/S207420867",
+    "display_name": "Journal for the Scientific Study of Religion",
+    "checked": "2026-12-21"
+  },
+  "journal of abnormal psychology": {
+    "id": "https://openalex.org/S121947241",
+    "display_name": "Journal of Abnormal Psychology",
+    "checked": "2026-12-21"
+  },
+  "journal of accounting and economics": {
+    "id": "https://openalex.org/S62142384",
+    "display_name": "Journal of Accounting and Economics",
+    "checked": "2026-12-21"
+  },
+  "journal of adolescence": {
+    "id": "https://openalex.org/S179289126",
+    "display_name": "Journal of Adolescence",
+    "checked": "2026-12-21"
+  },
+  "journal of advanced nursing": {
+    "id": "https://openalex.org/S137832324",
+    "display_name": "Journal of Advanced Nursing",
+    "checked": "2026-12-21"
+  },
+  "journal of advertising": {
+    "id": "https://openalex.org/S103311983",
+    "display_name": "Journal of Advertising",
+    "checked": "2026-12-21"
+  },
+  "journal of advertising research": {
+    "id": "https://openalex.org/S61992289",
+    "display_name": "Journal of Advertising Research",
+    "checked": "2026-12-21"
+  },
+  "journal of affective disorders": {
+    "id": "https://openalex.org/S113871862",
+    "display_name": "Journal of Affective Disorders",
+    "checked": "2026-12-21"
+  },
+  "journal of alzheimers disease": {
+    "id": null,
+    "checked": "2026-12-21"
+  },
+  "journal of anxiety disorders": {
+    "id": "https://openalex.org/S110204754",
+    "display_name": "Journal of Anxiety Disorders",
+    "checked": "2026-12-21"
+  },
+  "journal of applied behavior analysis": {
+    "id": "https://openalex.org/S125122479",
+    "display_name": "Journal of Applied Behavior Analysis",
+    "checked": "2026-12-21"
+  },
+  "journal of applied econometrics": {
+    "id": "https://openalex.org/S85739584",
+    "display_name": "Journal of Applied Econometrics",
+    "checked": "2026-12-21"
+  },
+  "journal of applied physiology": {
+    "id": "https://openalex.org/S140889577",
+    "display_name": "Journal of Applied Physiology",
+    "checked": "2026-12-21"
+  },
+  "journal of applied psychology": {
+    "id": "https://openalex.org/S166002381",
+    "display_name": "Journal of Applied Psychology",
+    "checked": "2026-12-21"
+  },
+  "journal of applied research in memory and cognition": {
+    "id": "https://openalex.org/S2764634622",
+    "display_name": "Journal of Applied Research in Memory and Cognition",
+    "checked": "2026-12-21"
+  },
+  "journal of applied social psychology": {
+    "id": "https://openalex.org/S161350934",
+    "display_name": "Journal of Applied Social Psychology",
+    "checked": "2026-12-21"
+  },
+  "journal of autism and developmental disorders": {
+    "id": "https://openalex.org/S181451930",
+    "display_name": "Journal of Autism and Developmental Disorders",
+    "checked": "2026-12-21"
+  },
+  "journal of behavior therapy and experimental psychiatry": {
+    "id": "https://openalex.org/S117021518",
+    "display_name": "Journal of Behavior Therapy and Experimental Psychiatry",
+    "checked": "2026-12-21"
+  },
+  "journal of behavioral addictions": {
+    "id": "https://openalex.org/S2764456207",
+    "display_name": "Journal of Behavioral Addictions",
+    "checked": "2026-12-21"
+  },
+  "journal of behavioral decision making": {
+    "id": "https://openalex.org/S117214846",
+    "display_name": "Journal of Behavioral Decision Making",
+    "checked": "2026-12-21"
+  },
+  "journal of behavioral education": {
+    "id": "https://openalex.org/S90932718",
+    "display_name": "Journal of Behavioral Education",
+    "checked": "2026-12-21"
+  },
+  "journal of biological chemistry": {
+    "id": "https://openalex.org/S140251998",
+    "display_name": "Journal of Biological Chemistry",
+    "checked": "2026-12-21"
+  },
+  "journal of bone and mineral research": {
+    "id": "https://openalex.org/S128199769",
+    "display_name": "Journal of Bone and Mineral Research",
+    "checked": "2026-12-21"
   }
 }
