@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-23T06:16:12Z",
+  "last_updated": "2026-12-24T06:16:12Z",
   "n_total": {
-    "replication": 2903,
-    "reproduction-numerical": 223,
-    "reproduction-robustness": 88
+    "replication": 2883,
+    "reproduction-numerical": 226,
+    "reproduction-robustness": 93
   },
   "source": "scripts/compute_pub_status.py"
 }
