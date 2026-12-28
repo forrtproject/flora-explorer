@@ -1,24 +1,24 @@
 {
   "reproduction-numerical": {
     "successful": {
-      "n_originals": 108,
-      "n_reproductions": 109,
-      "n_citations_to_original": 19086,
-      "n_citations_to_reproduction": 199,
-      "n_cocitations": 126,
-      "median_citations_per_original": 65.0,
-      "mean_citations_per_reproduction": 1.83,
-      "mean_cocitation_rate": 0.0128
+      "n_originals": 110,
+      "n_reproductions": 111,
+      "n_citations_to_original": 21703,
+      "n_citations_to_reproduction": 248,
+      "n_cocitations": 160,
+      "median_citations_per_original": 66.5,
+      "mean_citations_per_reproduction": 2.23,
+      "mean_cocitation_rate": 0.0145
     },
     "issues": {
-      "n_originals": 47,
-      "n_reproductions": 50,
-      "n_citations_to_original": 26613,
-      "n_citations_to_reproduction": 135,
-      "n_cocitations": 101,
-      "median_citations_per_original": 108.0,
-      "mean_citations_per_reproduction": 2.7,
-      "mean_cocitation_rate": 0.0125
+      "n_originals": 48,
+      "n_reproductions": 51,
+      "n_citations_to_original": 26636,
+      "n_citations_to_reproduction": 141,
+      "n_cocitations": 102,
+      "median_citations_per_original": 107.5,
+      "mean_citations_per_reproduction": 2.76,
+      "mean_cocitation_rate": 0.0134
     },
     "technical_failure": {
       "n_originals": 5,
@@ -33,24 +33,24 @@
   },
   "reproduction-robustness": {
     "robust": {
-      "n_originals": 6,
-      "n_reproductions": 6,
-      "n_citations_to_original": 411,
-      "n_citations_to_reproduction": 55,
-      "n_cocitations": 24,
-      "median_citations_per_original": 52.0,
-      "mean_citations_per_reproduction": 9.17,
-      "mean_cocitation_rate": 0.0897
+      "n_originals": 8,
+      "n_reproductions": 8,
+      "n_citations_to_original": 5196,
+      "n_citations_to_reproduction": 95,
+      "n_cocitations": 53,
+      "median_citations_per_original": 74.5,
+      "mean_citations_per_reproduction": 11.88,
+      "mean_cocitation_rate": 0.0929
     },
     "challenges": {
-      "n_originals": 31,
-      "n_reproductions": 31,
-      "n_citations_to_original": 27386,
-      "n_citations_to_reproduction": 521,
-      "n_cocitations": 283,
-      "median_citations_per_original": 234.0,
-      "mean_citations_per_reproduction": 16.81,
-      "mean_cocitation_rate": 0.0629
+      "n_originals": 34,
+      "n_reproductions": 34,
+      "n_citations_to_original": 29979,
+      "n_citations_to_reproduction": 561,
+      "n_cocitations": 303,
+      "median_citations_per_original": 200.5,
+      "mean_citations_per_reproduction": 16.5,
+      "mean_cocitation_rate": 0.0601
     }
   }
 }

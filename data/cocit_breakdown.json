@@ -1,36 +1,36 @@
 {
   "pub_status": {
     "individual": {
-      "n_originals": 2131,
-      "mean_rate": 0.1145,
-      "median_rate": 0.0604,
-      "grand_mean_rate": 0.0513
+      "n_originals": 2112,
+      "mean_rate": 0.115,
+      "median_rate": 0.0606,
+      "grand_mean_rate": 0.0519
     },
     "large_project": {
-      "n_originals": 432,
-      "mean_rate": 0.0427,
-      "median_rate": 0.0073,
+      "n_originals": 433,
+      "mean_rate": 0.0426,
+      "median_rate": 0.0072,
       "grand_mean_rate": 0.0207
     }
   },
   "outcome": {
     "successful": {
-      "n_originals": 984,
-      "mean_rate": 0.1175,
+      "n_originals": 977,
+      "mean_rate": 0.1176,
       "median_rate": 0.05,
-      "grand_mean_rate": 0.0577
+      "grand_mean_rate": 0.0578
     },
     "failed": {
-      "n_originals": 980,
-      "mean_rate": 0.0905,
-      "median_rate": 0.041,
-      "grand_mean_rate": 0.0649
+      "n_originals": 978,
+      "mean_rate": 0.091,
+      "median_rate": 0.0396,
+      "grand_mean_rate": 0.0663
     },
     "mixed": {
-      "n_originals": 622,
-      "mean_rate": 0.0949,
-      "median_rate": 0.0355,
-      "grand_mean_rate": 0.0279
+      "n_originals": 610,
+      "mean_rate": 0.0958,
+      "median_rate": 0.0373,
+      "grand_mean_rate": 0.028
     }
   }
 }

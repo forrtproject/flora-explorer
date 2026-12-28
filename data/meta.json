@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-21T04:09:58.504804+00:00",
-  "n_originals": 2564,
-  "n_originals_eligible": 2564,
-  "n_replications": 2773,
+  "last_updated": "2026-12-28T06:15:44.726214+00:00",
+  "n_originals": 2545,
+  "n_originals_eligible": 2545,
+  "n_replications": 2752,
   "outcome_counts": {
-    "failed": 1104,
-    "successful": 1030,
-    "mixed": 639
+    "failed": 1102,
+    "successful": 1025,
+    "mixed": 625
   },
   "pub_status_counts": {
-    "individual": 2308,
-    "large_project": 465
+    "individual": 2286,
+    "large_project": 466
   },
   "partial_run": false,
   "excluded_originals": [],
