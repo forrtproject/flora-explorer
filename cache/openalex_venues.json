@@ -32,137 +32,6 @@
   "investigative opthalmology & visual science": {
     "id": null
   },
-  "journal of broadcasting & electronic media": {
-    "id": "https://openalex.org/S143982487",
-    "display_name": "Journal of Broadcasting & Electronic Media"
-  },
-  "journal of business & economic statistics": {
-    "id": "https://openalex.org/S18095783",
-    "display_name": "Journal of Business and Economic Statistics"
-  },
-  "journal of business research": {
-    "id": "https://openalex.org/S93284759",
-    "display_name": "Journal of Business Research"
-  },
-  "journal of business venturing": {
-    "id": "https://openalex.org/S66201313",
-    "display_name": "Journal of Business Venturing"
-  },
-  "journal of child language": {
-    "id": "https://openalex.org/S31497010",
-    "display_name": "Journal of Child Language"
-  },
-  "journal of child psychology and psychiatry": {
-    "id": "https://openalex.org/S177929781",
-    "display_name": "Journal of Child Psychology and Psychiatry"
-  },
-  "journal of clinical psychology": {
-    "id": "https://openalex.org/S640450",
-    "display_name": "Journal of Clinical Psychology"
-  },
-  "journal of cognition and culture": {
-    "id": "https://openalex.org/S72721609",
-    "display_name": "Journal of Cognition and Culture"
-  },
-  "journal of cognitive neuroscience": {
-    "id": "https://openalex.org/S123144817",
-    "display_name": "Journal of Cognitive Neuroscience"
-  },
-  "journal of cognitive psychotherapy": {
-    "id": "https://openalex.org/S18971317",
-    "display_name": "Journal of Cognitive Psychotherapy"
-  },
-  "journal of communication": {
-    "id": "https://openalex.org/S107737141",
-    "display_name": "Journal of Communication"
-  },
-  "journal of computer-mediated communication": {
-    "id": "https://openalex.org/S30594836",
-    "display_name": "Journal of Computer-Mediated Communication"
-  },
-  "journal of conflict resolution": {
-    "id": "https://openalex.org/S20177303",
-    "display_name": "Journal of Conflict Resolution"
-  },
-  "journal of consciousness studies": {
-    "id": "https://openalex.org/S187383566",
-    "display_name": "Journal of Consciousness Studies"
-  },
-  "journal of consulting and clinical psychology": {
-    "id": "https://openalex.org/S118719888",
-    "display_name": "Journal of Consulting and Clinical Psychology"
-  },
-  "journal of consumer psychology": {
-    "id": "https://openalex.org/S163545350",
-    "display_name": "Journal of Consumer Psychology"
-  },
-  "journal of consumer research": {
-    "id": "https://openalex.org/S145429826",
-    "display_name": "Journal of Consumer Research"
-  },
-  "journal of counseling psychology": {
-    "id": "https://openalex.org/S135831435",
-    "display_name": "Journal of Counseling Psychology"
-  },
-  "journal of deaf studies and deaf education": {
-    "id": "https://openalex.org/S75150585",
-    "display_name": "The Journal of Deaf Studies and Deaf Education"
-  },
-  "journal of developmental & behavioral pediatrics": {
-    "id": "https://openalex.org/S116305490",
-    "display_name": "Journal of Developmental & Behavioral Pediatrics"
-  },
-  "journal of early intervention": {
-    "id": "https://openalex.org/S114004174",
-    "display_name": "Journal of Early Intervention"
-  },
-  "journal of economic behavior & organization": {
-    "id": "https://openalex.org/S62201805",
-    "display_name": "Journal of Economic Behavior & Organization"
-  },
-  "journal of economic theory": {
-    "id": "https://openalex.org/S149131268",
-    "display_name": "Journal of Economic Theory"
-  },
-  "journal of educational administration": {
-    "id": "https://openalex.org/S88066655",
-    "display_name": "Journal of Educational Administration"
-  },
-  "journal of educational psychology": {
-    "id": "https://openalex.org/S61703936",
-    "display_name": "Journal of Educational Psychology"
-  },
-  "journal of environmental psychology": {
-    "id": "https://openalex.org/S32271328",
-    "display_name": "Journal of Environmental Psychology"
-  },
-  "journal of experimental child psychology": {
-    "id": "https://openalex.org/S201005279",
-    "display_name": "Journal of Experimental Child Psychology"
-  },
-  "journal of experimental political science": {
-    "id": "https://openalex.org/S4210184980",
-    "display_name": "Journal of Experimental Political Science"
-  },
-  "journal of experimental psychology: general": {
-    "id": "https://openalex.org/S62013203",
-    "display_name": "Journal of Experimental Psychology General"
-  },
-  "journal of experimental psychology: human learning and memory": {
-    "id": null
-  },
-  "journal of experimental psychology: human perception and performance": {
-    "id": "https://openalex.org/S26008998",
-    "display_name": "Journal of Experimental Psychology Human Perception & Performance"
-  },
-  "journal of experimental psychology: learning, memory, and cognition": {
-    "id": "https://openalex.org/S18666220",
-    "display_name": "Journal of Experimental Psychology Learning Memory and Cognition"
-  },
-  "journal of experimental social psychology": {
-    "id": "https://openalex.org/S12410666",
-    "display_name": "Journal of Experimental Social Psychology"
-  },
   "journal of family business strategy": {
     "id": "https://openalex.org/S118119388",
     "display_name": "Journal of Family Business Strategy"
@@ -1648,18 +1517,6 @@
     "id": "https://openalex.org/S2876017",
     "display_name": "Journal of Banking & Finance"
   },
-  "journal of business ethics": {
-    "id": "https://openalex.org/S76633192",
-    "display_name": "Journal of Business Ethics"
-  },
-  "journal of business venturing insights": {
-    "id": "https://openalex.org/S2898242091",
-    "display_name": "Journal of Business Venturing Insights"
-  },
-  "journal of corporate finance": {
-    "id": "https://openalex.org/S152282257",
-    "display_name": "Journal of Corporate Finance"
-  },
   "journal of cultural economics": {
     "id": "https://openalex.org/S31225034",
     "display_name": "Journal of Cultural Economics"
@@ -1754,10 +1611,6 @@
     "id": "https://openalex.org/S24815079",
     "display_name": "Journal of Emotional and Behavioral Disorders"
   },
-  "journal of experimental psychology: applied": {
-    "id": "https://openalex.org/S79587319",
-    "display_name": "Journal of Experimental Psychology Applied"
-  },
   "language and speech": {
     "id": "https://openalex.org/S137261208",
     "display_name": "Language and Speech"
@@ -1781,20 +1634,12 @@
     "id": "https://openalex.org/S52057175",
     "display_name": "Research in Science Education"
   },
-  "journal of economic psychology": {
-    "id": "https://openalex.org/S71968408",
-    "display_name": "Journal of Economic Psychology"
-  },
   "proceedings of the 54th acm technical symposium on computer science education v. 1": {
     "id": null
   },
   "sociological science": {
     "id": "https://openalex.org/S2739021930",
     "display_name": "Sociological Science"
-  },
-  "journal of evolutionary psychology": {
-    "id": "https://openalex.org/S4210189590",
-    "display_name": "Journal of Evolutionary Psychology"
   },
   "journal of religion and health": {
     "id": "https://openalex.org/S67703274",
@@ -1850,10 +1695,6 @@
   "jahrb\u00fccher f\u00fcr national\u00f6konomie und statistik": {
     "id": "https://openalex.org/S97042997",
     "display_name": "Jahrb\u00fccher f\u00fcr National\u00f6konomie und Statistik"
-  },
-  "journal of development economics": {
-    "id": "https://openalex.org/S101209419",
-    "display_name": "Journal of Development Economics"
   },
   "journal of money, credit and banking": {
     "id": "https://openalex.org/S2058785",
@@ -1915,21 +1756,6 @@
     "id": null
   },
   "international finance discussion papers": {
-    "id": null
-  },
-  "journal of cognition": {
-    "id": null
-  },
-  "journal of cognitive psychology": {
-    "id": null
-  },
-  "journal of communication technology": {
-    "id": null
-  },
-  "journal of community psychology": {
-    "id": null
-  },
-  "journal of experimental psychology": {
     "id": null
   },
   "journal of medical genetics": {
@@ -2011,10 +1837,6 @@
   "arxiv": {
     "id": null
   },
-  "journal of experimental psychopathology": {
-    "id": "https://openalex.org/S2764689155",
-    "display_name": "Journal of Experimental Psychopathology"
-  },
   "psychology of addictive behaviors": {
     "id": "https://openalex.org/S31064911",
     "display_name": "Psychology of Addictive Behaviors"
@@ -2043,10 +1865,6 @@
     "id": "https://openalex.org/S119722071",
     "display_name": "Annals of Internal Medicine"
   },
-  "journal of clinical nursing": {
-    "id": "https://openalex.org/S180106345",
-    "display_name": "Journal of Clinical Nursing"
-  },
   "journal of infectious diseases": {
     "id": "https://openalex.org/S54542293",
     "display_name": "The Journal of Infectious Diseases"
@@ -2072,14 +1890,6 @@
   "pediatric exercise science": {
     "id": "https://openalex.org/S83692137",
     "display_name": "Pediatric Exercise Science"
-  },
-  "journal of cross-cultural psychology": {
-    "id": "https://openalex.org/S23753256",
-    "display_name": "Journal of Cross-Cultural Psychology"
-  },
-  "journal of education and work": {
-    "id": "https://openalex.org/S32136629",
-    "display_name": "Journal of Education and Work"
   },
   "journal of happiness studies": {
     "id": "https://openalex.org/S202734349",
@@ -2134,10 +1944,6 @@
   },
   "linguistic variation: models and methods": {
     "id": null
-  },
-  "journal of clinical child & adolescent psychology": {
-    "id": "https://openalex.org/S108595589",
-    "display_name": "Journal of Clinical Child & Adolescent Psychology"
   },
   "thinking & reasoning": {
     "id": "https://openalex.org/S177321595",
@@ -4182,5 +3988,255 @@
     "id": "https://openalex.org/S128199769",
     "display_name": "Journal of Bone and Mineral Research",
     "checked": "2026-12-21"
+  },
+  "journal of broadcasting & electronic media": {
+    "id": "https://openalex.org/S143982487",
+    "display_name": "Journal of Broadcasting & Electronic Media",
+    "checked": "2026-12-28"
+  },
+  "journal of business & economic statistics": {
+    "id": "https://openalex.org/S18095783",
+    "display_name": "Journal of Business and Economic Statistics",
+    "checked": "2026-12-28"
+  },
+  "journal of business ethics": {
+    "id": "https://openalex.org/S76633192",
+    "display_name": "Journal of Business Ethics",
+    "checked": "2026-12-28"
+  },
+  "journal of business research": {
+    "id": "https://openalex.org/S93284759",
+    "display_name": "Journal of Business Research",
+    "checked": "2026-12-28"
+  },
+  "journal of business venturing": {
+    "id": "https://openalex.org/S66201313",
+    "display_name": "Journal of Business Venturing",
+    "checked": "2026-12-28"
+  },
+  "journal of business venturing insights": {
+    "id": "https://openalex.org/S2898242091",
+    "display_name": "Journal of Business Venturing Insights",
+    "checked": "2026-12-28"
+  },
+  "journal of child language": {
+    "id": "https://openalex.org/S31497010",
+    "display_name": "Journal of Child Language",
+    "checked": "2026-12-28"
+  },
+  "journal of child psychology and psychiatry": {
+    "id": "https://openalex.org/S177929781",
+    "display_name": "Journal of Child Psychology and Psychiatry",
+    "checked": "2026-12-28"
+  },
+  "journal of clinical child & adolescent psychology": {
+    "id": "https://openalex.org/S108595589",
+    "display_name": "Journal of Clinical Child & Adolescent Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of clinical nursing": {
+    "id": "https://openalex.org/S180106345",
+    "display_name": "Journal of Clinical Nursing",
+    "checked": "2026-12-28"
+  },
+  "journal of clinical psychology": {
+    "id": "https://openalex.org/S640450",
+    "display_name": "Journal of Clinical Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of cognition": {
+    "id": "https://openalex.org/S4210179552",
+    "display_name": "Journal of Cognition",
+    "checked": "2026-12-28"
+  },
+  "journal of cognition and culture": {
+    "id": "https://openalex.org/S72721609",
+    "display_name": "Journal of Cognition and Culture",
+    "checked": "2026-12-28"
+  },
+  "journal of cognitive neuroscience": {
+    "id": "https://openalex.org/S123144817",
+    "display_name": "Journal of Cognitive Neuroscience",
+    "checked": "2026-12-28"
+  },
+  "journal of cognitive psychology": {
+    "id": "https://openalex.org/S2765022084",
+    "display_name": "Journal of Cognitive Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of cognitive psychotherapy": {
+    "id": "https://openalex.org/S18971317",
+    "display_name": "Journal of Cognitive Psychotherapy",
+    "checked": "2026-12-28"
+  },
+  "journal of communication": {
+    "id": "https://openalex.org/S107737141",
+    "display_name": "Journal of Communication",
+    "checked": "2026-12-28"
+  },
+  "journal of communication technology": {
+    "id": "https://openalex.org/S4210232511",
+    "display_name": "Journal of Communication Technology",
+    "checked": "2026-12-28"
+  },
+  "journal of community psychology": {
+    "id": "https://openalex.org/S72553257",
+    "display_name": "Journal of Community Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of computer-mediated communication": {
+    "id": "https://openalex.org/S30594836",
+    "display_name": "Journal of Computer-Mediated Communication",
+    "checked": "2026-12-28"
+  },
+  "journal of conflict resolution": {
+    "id": "https://openalex.org/S20177303",
+    "display_name": "Journal of Conflict Resolution",
+    "checked": "2026-12-28"
+  },
+  "journal of consciousness studies": {
+    "id": "https://openalex.org/S187383566",
+    "display_name": "Journal of Consciousness Studies",
+    "checked": "2026-12-28"
+  },
+  "journal of consulting and clinical psychology": {
+    "id": "https://openalex.org/S118719888",
+    "display_name": "Journal of Consulting and Clinical Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of consumer psychology": {
+    "id": "https://openalex.org/S163545350",
+    "display_name": "Journal of Consumer Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of consumer research": {
+    "id": "https://openalex.org/S145429826",
+    "display_name": "Journal of Consumer Research",
+    "checked": "2026-12-28"
+  },
+  "journal of corporate finance": {
+    "id": "https://openalex.org/S152282257",
+    "display_name": "Journal of Corporate Finance",
+    "checked": "2026-12-28"
+  },
+  "journal of counseling psychology": {
+    "id": "https://openalex.org/S135831435",
+    "display_name": "Journal of Counseling Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of cross-cultural psychology": {
+    "id": "https://openalex.org/S23753256",
+    "display_name": "Journal of Cross-Cultural Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of deaf studies and deaf education": {
+    "id": "https://openalex.org/S75150585",
+    "display_name": "The Journal of Deaf Studies and Deaf Education",
+    "checked": "2026-12-28"
+  },
+  "journal of development economics": {
+    "id": "https://openalex.org/S101209419",
+    "display_name": "Journal of Development Economics",
+    "checked": "2026-12-28"
+  },
+  "journal of developmental & behavioral pediatrics": {
+    "id": "https://openalex.org/S116305490",
+    "display_name": "Journal of Developmental & Behavioral Pediatrics",
+    "checked": "2026-12-28"
+  },
+  "journal of early intervention": {
+    "id": "https://openalex.org/S114004174",
+    "display_name": "Journal of Early Intervention",
+    "checked": "2026-12-28"
+  },
+  "journal of economic behavior & organization": {
+    "id": "https://openalex.org/S62201805",
+    "display_name": "Journal of Economic Behavior & Organization",
+    "checked": "2026-12-28"
+  },
+  "journal of economic psychology": {
+    "id": "https://openalex.org/S71968408",
+    "display_name": "Journal of Economic Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of economic theory": {
+    "id": "https://openalex.org/S149131268",
+    "display_name": "Journal of Economic Theory",
+    "checked": "2026-12-28"
+  },
+  "journal of education and work": {
+    "id": "https://openalex.org/S32136629",
+    "display_name": "Journal of Education and Work",
+    "checked": "2026-12-28"
+  },
+  "journal of educational administration": {
+    "id": "https://openalex.org/S88066655",
+    "display_name": "Journal of Educational Administration",
+    "checked": "2026-12-28"
+  },
+  "journal of educational psychology": {
+    "id": "https://openalex.org/S61703936",
+    "display_name": "Journal of Educational Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of environmental psychology": {
+    "id": "https://openalex.org/S32271328",
+    "display_name": "Journal of Environmental Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of evolutionary psychology": {
+    "id": "https://openalex.org/S4210189590",
+    "display_name": "Journal of Evolutionary Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental child psychology": {
+    "id": "https://openalex.org/S201005279",
+    "display_name": "Journal of Experimental Child Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental political science": {
+    "id": "https://openalex.org/S4210184980",
+    "display_name": "Journal of Experimental Political Science",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychology": {
+    "id": "https://openalex.org/S4210168021",
+    "display_name": "Journal of Experimental Psychology",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychology: applied": {
+    "id": "https://openalex.org/S79587319",
+    "display_name": "Journal of Experimental Psychology: Applied",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychology: general": {
+    "id": "https://openalex.org/S62013203",
+    "display_name": "Journal of Experimental Psychology: General",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychology: human learning and memory": {
+    "id": "https://openalex.org/S4210236024",
+    "display_name": "Journal of Experimental Psychology Human Learning & Memory",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychology: human perception and performance": {
+    "id": "https://openalex.org/S26008998",
+    "display_name": "Journal of Experimental Psychology Human Perception & Performance",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychology: learning, memory, and cognition": {
+    "id": "https://openalex.org/S18666220",
+    "display_name": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental psychopathology": {
+    "id": "https://openalex.org/S2764689155",
+    "display_name": "Journal of Experimental Psychopathology",
+    "checked": "2026-12-28"
+  },
+  "journal of experimental social psychology": {
+    "id": "https://openalex.org/S12410666",
+    "display_name": "Journal of Experimental Social Psychology",
+    "checked": "2026-12-28"
   }
 }
