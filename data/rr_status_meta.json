@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-21T13:04:33Z",
+  "last_updated": "2026-12-28T13:04:52Z",
   "n_total": {
-    "replication": 2904,
-    "reproduction-numerical": 223,
-    "reproduction-robustness": 88
+    "replication": 2883,
+    "reproduction-numerical": 226,
+    "reproduction-robustness": 93
   },
   "n_rr_library_items": 3830,
   "source": "scripts/compute_rr_status.py",
